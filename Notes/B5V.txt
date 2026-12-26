@@ -1,0 +1,533 @@
+B5V
+
+Garrison94 does not list a B5V anchor standard, but MK73 consider rho Aur the B5V dagger standard.
+
+MK43 standard:         kap Hya - B5V
+JM53 standard:         rho Aur - B5V
+		       kap Hya - B5V
+		       nu And - B5V
+		       HD 4142 - B5V
+		       HD 14372 - B5V
+		       lam Cyg - B5V
+		       psi^2 Aqr - B5V
+Garrison67 standard:   rho Aur - B5V
+		       nu And - B5V 
+Lesh68 standard:       rho Aur - B5V
+		       nu And - B5V
+Abt68 standard:        HD 36936 - B5V
+Hiltner69 standard:    rho Aur (= HD 34759) - B5V
+Schild71 standard:     rho Aur - B5V
+Cowley72 standard:     nu And - B5V
+		       lam Cyg - B5V
+		       HR 5915 - B5V
+MK73 dagger standard:  rho Aur (=HR 1749) - B5V 
+Houk75 standard:       kap Hya - B5V (prim. standard)
+		       psi^2 Aqr (=HR 8858) - B5V (prim. standard)
+Garrison77 standard:   kap Hya - B5V
+MK78 standard:         HD 36936 - B5V
+Garrison79 standard:   HD 145792 - B5V
+		       HD 147701 - B5V
+		       rho Oph C - B5V
+		       rho Oph D - B5V
+Keenan85_IAU standard: HD 36936 - B5V
+WiegertGarrison98 st.: kap Hya - B5V
+GrayAtlas standard:    HD 36936 - B5V
+		       HD 21278 (= HR 1034) - B5V
+GrayNstars standard:   HD 36936 - B5V
+Negueruela24 stans:    tau Her (=HD 147394) - B5V (vsini=32km/s)
+                       HD 4142   - B5V (vsini=199km/s)
+		       HD 161572 - B5V (vsini=186km/s)
+		       HD 36936  - B5V (vsini=219km/s)
+		       HD 20809  - B5V (vsini=168km/s)
+
+Skiff08 flagged HD 34759 (MK73) and HD 36936 (MK78) as B5V standards. 
+
+Dereddening calculations using the Q-method in this file have been
+updated to the revised calibration (10/10/2011).
+
+(B-V)(B5V) =  -0.13 ; Deng20 
+(B-V)(B5V) =  -0.148 ; Crawford76
+(B-V)(B5V) = -0.149 ; sec. stan. kap Hya (EEM dereddened via Q-method)
+(B-V)(B5V) =  -0.15  ; Garrison67
+(B-V)(B5V) =  -0.15  ; Wegner14 
+(B-V)(B5V) = -0.156 ; sec. stan. nu And (EEM dereddened via Q-method) 
+(B-V)(B5V) = -0.156 ; pri. stan. rho Aur (EEM dereddened via Q-method)
+(B-V)(B5V) = -0.156 ; EEM dereddened 97 HIP B5V stars (Q-method, E(B-V)<0.1)
+(B-V)(B5V) =  -0.159 ; Gutierrez-Moreno79
+(B-V)(B5V) =  -0.16  ; JohnsonMorgan53,Morgan53,Johnson63,Johnson65,Johnson66,Fitzgerald70, Morgan71
+(B-V)(B5V) =  -0.17  ; SchmidtKaler82
+=> adopt (B-V)(B5V) = -0.156 [updated 8/15/2024]
+
+The bluest B5V star that I can find is HIP 39906 (B-V = -0.160+-0.004), so <(B-V)o> is probably near this value.
+
+(U-B)(B5V) = -0.551 ; sec. stan. kap Hya (EEM dereddened via Q-method)
+(U-B)(B5V) =  -0.56  ; Johnson63,Johnson65,Johnson66
+(U-B)(B5V) = -0.564 ; sec. stan. HD 36936 (EEM dereddened via Q-method) 
+(U-B)(B5V) = -0.581 ; pri. stan. rho Aur (EEM dereddened via Q-method)
+(U-B)(B5V) = -0.581 ; ter. stan. nu And (EEM dereddened via Q-method)
+(U-B)(B5V) =  -0.58  ; Bessell98, Fitzgerald70, Schmidt-Kaler82
+(U-B)(B5V) = -0.578 ; EEM dereddened N=97 HIP B5V stars (Q-method, E(B-V)<0.1)
+=> adopt (U-B)(B5V) = -0.581 [updated 5/31/2024]
+=> adopt     Q(B5V) = -0.469 (=(U-B)-0.72*(B-V) = -0.581 - 0.72*-0.156)
+
+(V-Rj)(B5V) = -0.06 ; Johnson65,Johnson66
+=> adopt (V-Rj)(B5V) = -0.06 [updated 10/1/2025] 
+
+(V-Rc)(B5V) = -0.070 ; color trend U-B vs V-Rc for U-B=-0.581
+(V-Rc)(B5V) =  -0.09 ; Winkler97
+=> adopt (V-Rc)(B5V) = -0.070 [updated 5/31/2024]
+
+(R-Ij)(B5V) = -0.16 ; Johnson66
+
+(R-Ic)(B5V) = -0.095 ; color trend U-B vs V-Rc for U-B=-0.581
+=> adopt (R-Ic)(B5V) = -0.095 [updated 5/31/2024]
+
+(V-Ij)(B5V) = -0.22 ; Johnson66
+(V-Ij)(B5V) = -0.22 ; Joh
+(V-Ic)(B5V) = -0.157 ; V-Ij=-0.22 => V-Ic via Hipparcos Vol. 1 Field H42
+(V-Ic)(B5V) = -0.157 ; B-V=-0.156 => V-Ic via Hipparcos Vol. 1 Table 1.3.7
+(V-Ic)(B5V) = -0.165 ; color trend U-B vs V-Ic for U-B=-0.581
+(V-Ic)(B5V) =  -0.18 ; Winkler97
+=> adopt (V-Ic)(B5V) = -0.16 [updated 6/15/2025]
+
+(V-Jj)(B5V) = -0.35 ; Johnson66
+(V-Jj)(B5V) = -0.36 ; Johnson65
+
+(V-J)(B5V) = -0.315 ; color trend U-B vs V-J for U-B=-0.581
+(V-J)(B5V) =  -0.33 ; Wegner14/2MASS
+=> adopt (V-J)(B5V) = -0.315 [updated 5/31/2024]
+
+(V-H)(B5V) =  -0.37 ; Wegner14/2MASS
+(V-H)(B5V) = -0.404 ; color trend U-B vs V-H for U-B=-0.581
+=> adopt (V-H)(B5V) = -0.404 [updated 5/31/2024]
+
+(V-Kj)(B5V) = -0.47 ; Johnson65,Johnson66
+=> adopt (V-Kj)(B5V) = -0.47 [updated 10/1/2025] 
+
+(V-K)(B5V) = -0.469 ; Glass97(SAAO/Carter90_system)
+(V-K)(B5V) = -0.50  ; Winkler97/SAAO
+
+(V-Ks)(B5V) =  -0.229 ; HIP_25025_ B5V d= 198.177pc, (B-V)=0.021 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.267 ; HIP_37915_ B5V d= 198.255pc, (B-V)=0.008 (dereddened from Kervella19)
+(V-Ks)(B5V) = -0.292 ; sec. stan. HD 36936 = Paranago 1664
+(V-Ks)(B5V) =  -0.359 ; HIP_2912_ B5V d= 175.531pc, (B-V)=0.024 (dereddened from Kervella19)
+(V-Ks)(B5V) = -0.374 ; sec. stan. kap Hya = HD 83754 (see below)
+(V-Ks)(B5V) =  -0.377 ; HIP_37623_ B5V d= 193.949pc, (B-V)=0.007 (dereddened from Kervella19)
+(V-Ks)(B5V) = -0.379 ; ter. stan. nu And = HD 4727 (see below)
+(V-Ks)(B5V) = -0.382 ; pri. stan. rho Aur = HD 34759 (see below)
+(V-Ks)(B5V) =  -0.389 ; HIP_42459_ B5V d= 159.134pc, (B-V)=0.006 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.395 ; HIP_103089_ B5V d= 171.262pc, (B-V)=0.020 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.395 ; HIP_27810_ B5V d= 105.474pc, (B-V)=0.001 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.396 ; HIP_39906_ B5V d= 138.141pc, (B-V)=0.004 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.411 ; HIP_85385_ B5V d= 185.322pc, (B-V)=0.027 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.411 ; HIP_76945_ B5V d= 128.337pc, (B-V)=0.011 (dereddened from Kervella19)
+(V-Ks)(B5V) = -0.417 ; from intrinsic color sequence for U-B=-0.581
+(V-Ks)(B5V) =  -0.42  ; Wegner14/2MASS  
+(V-Ks)(B5V) = -0.427 ; HIP_3881_ [standard] B5V d= 171.644pc, (B-V)=0.017 (dereddened from Kervella19)
+(V-Ks)(B5V) =  -0.448 ; HIP_75647_ B5V d= 141.503pc, (B-V)=0.014 (dereddened from Kervella19)
+=> adopt (V-Ks)(B5V) = -0.38 [updated 5/31/2024]
+
+(J-H)(B5V) = -0.053 ; Glass97(SAAO/Carter90_system)
+(J-H)(B5V) = -0.06  ; Winkler97/SAAO
+
+(J-H)(B5V) = -0.082 ; EEM dereddened B-V vs J-H trend (see B0V notes at end) for B-V=-0.156
+(J-H)(B5V) = -0.09  ; Deng20/2MASS
+(J-H)(B5V) = -0.09  ; Straizys09 
+(J-H)(B5V) = -0.106 ; Koornneef83 (J-H=-0.06) converted to 2MASS via Carpenter01 (B5 stars)
+(J-H)(B5V) = -0.11 (+-0.004 rms) ; SteadHoare11
+=> adopt (J-H)(B5V) = -0.09 [updated 5/1/2025]
+
+(H-K)(B5V) = -0.054 ; Glass97(SAAO/Carter90_system)
+(H-K)(B5V) = -0.06  ; Winkler97/SAAO
+
+(H-Ks)(B5V) = -0.007 ; EEM dereddened B-V vs H-Ks trend (see B0V notes at end) for B-V=-0.156
+(H-Ks)(B5V) = -0.02 ; Deng20/2MASS
+(H-Ks)(B5V) = -0.03 (+-0.004 rms) ; SteadHoare11
+=> adopt (H-Ks)(B5V) = -0.007 [updated 5/1/2024]
+
+(J-Ks)(B5V) = -0.11 ; Deng20/2MASS
+
+(V-Lj)(B5V) = -0.45 ; Johnson65
+(V-Lj)(B5V) = -0.48 ; Johnson66
+
+(K-L)(B5V) = -0.058 ; Glass97(SAAO/Carter90_system)
+
+(Ks-W1)(B5V) =  0.029 ; EEM trend for d<30pc for B-V=-0.156
+(Ks-W1)(B5V) =  -0.03  ; Deng20
+=> adopt (Ks-W1)(B5V) = 0.029 [updated 12/29/2019]
+
+(u-g)(B5V)   =  0.21  ; Kesseli17
+(u'-g')(B5V) =  0.23  ; Deng20 (blue-edge method)
+(u-g)(B5V)   =  0.262 ; Fukugita11 interp B2V-B7V
+(u'-g')(B5V) =  0.338 ; Fukugita96 u'-g' calibration for (U-B)=-0.581
+(u'-g')(B5V) =  0.347 ; Smith02 u'-g' calibration for (U-B)=-0.581
+(u-g)(B5V)   =  0.40  ; Covey07/synthetic_from_Pickles98_templates interp B3V-B5/7V
+=> adopt (u-g)(B5V) = 0.30 [updated 2/1/2025]
+
+(g-V)(B5V) = -0.207 ; Bilir05 transformation B-V=-0.156 => g-V
+(g-V)(B5V) = -0.209 ; Pancino22 transformation B-V=-0.156 => g-V
+(g-V)(B5V) = -0.226 ; Jordi06 transformation B-V=-0.156 => g-V
+=> adopt (g-V)(B5V) = -0.21 [updated 5/1/2025] 
+
+(g-r)(B5V) =  -0.23  ; Deng20
+(g-r)(B5V) = -0.35  ; Kesseli17
+(g-r)(B5V) = -0.413 ; Covey07 interp B3V -0.46 to B5/7 -0.39
+(g-r)(B5V) = -0.427 ; Bilir05 transformation B-V=-0.156 => g-r
+=> adopt (g-r)(B5V) = -0.41 [updated 5/1/2025] 
+
+(r-i)(B5V) = -0.25  ; Deng20
+(r-i)(B5V) = -0.31  ; Kesseli17
+(r-i)(B5V) = -0.315 ; Jordi06 transformation R-Ic=-0.095
+(r-i)(B5V) = -0.322 ; Bilir05 transformation R-Ic=-0.095
+=> adopt (r-i)(B5V) = -0.31 [updated 5/1/2025] 
+
+(i-z)(B5V) = -0.19 ; Deng20
+(i-z)(B5V) = -0.21 ; Kesseli17
+=> adopt (i-z)(B5V) = -0.20 [updated 6/18/2024]
+
+(z-y)(B5V) = -0.10 ; Deng20 
+
+(Bp-Rp)(B5V) = -0.21  ; Deng20 (GaiaDR2)
+(Bp-Rp)(B5V) = -0.231 ; Evans18 trend for V-I=-0.165 (GaiaDR2)
+
+(Bp-Rp)(B5V) = -0.156 ; converting B-V=-0.156 to Bp-Rp via Pancino22 (GaiaDR3)
+=> adopt (Bp-Rp)(B5V) = -0.156 [updated 10/10/2026] (GaiaDR3) 
+
+(Bp-G)(B5V) = -0.050 ; converting B-V=-0.156 to Bp-G via Pancino22 (GaiaDR3)
+=> adopt (Bp-G)(B5V) = -0.050 [updated 10/10/2026] (GaiaDR3) 
+
+(G-Rp)(B5V) = -0.107 ; converting B-V=-0.156 to G-Rp via Pancino22 (GaiaDR3)
+=> adopt (G-Rp)(B5V) = -0.107 [updated 10/10/2026] (GaiaDR3) 
+
+(G-V)(B5V) = -0.003 ; HIP_78540 B5V V=6.385 G=6.3588 E(B-V)=0.160 (calc from Kervella22)
+(G-V)(B5V) =   0.002 ; HIP_55350 B5V V=6.410 G=6.3817 E(B-V)=0.212 (calc from Kervella22)
+(G-V)(B5V) =  0.006 ; HIP_35326 B5Vn V=6.424 G=6.4287 E(B-V)=0.015 (calc from Kervella22)
+(G-V)(B5V) =  0.007 ; HIP_33922 B5V V=6.994 G=6.9999 E(B-V)=0.013 (calc from Kervella22)
+(G-V)(B5V) =  0.007 ; fit for B dwarfs from Kervella19 corrected for E(B-V), eval for (V-Ks)=-0.492
+(G-V)(B5V) =  0.008 ; HIP_95400 B5V V=6.516 G=6.5126 E(B-V)=0.084 (calc from Kervella22)
+(G-V)(B5V) =  0.011 ; HIP_14566 B5V V=6.321 G=6.3166 E(B-V)=0.113 (calc from Kervella22)
+(G-V)(B5V) =  0.013 ; HIP_37823 B5V V=6.007 G=6.0166 E(B-V)=0.029 (calc from Kervella22)
+(G-V)(B5V) =  0.014 ; HIP_73500 B5V V=6.700 G=6.7035 E(B-V)=0.076 (calc from Kervella22)
+(G-V)(B5V) =  0.014 ; HIP_49835 B5Vnn V=7.088 G=7.0873 E(B-V)=0.107 (calc from Kervella22)
+(G-V)(B5V) =  0.016 ; HIP_95818 B5Vn V=6.319 G=6.3271 E(B-V)=0.059 (calc from Kervella22)
+(G-V)(B5V) =  0.018 ; HIP_37765 B5V V=6.736 G=6.7487 E(B-V)=0.040 (calc from Kervella22)
+(G-V)(B5V) =  0.018 ; HIP_35893 B5V V=6.288 G=6.3058 E(B-V)=0.007 (calc from Kervella22)
+(G-V)(B5V) =  0.022 ; HIP_50038 B5V V=7.030 G=7.0331 E(B-V)=0.134 (calc from Kervella22)
+(G-V)(B5V) =  0.023 ; HIP_25025 B5V V=7.094 G=7.1141 E(B-V)=0.021 (calc from Kervella22)
+=> adopt (G-V)(B5V) = 0.013 [updated 2/20/2023]
+
+Teff(B5V) = 15994 K ; B-V=-0.156 => Teff(Bessell98,logg=4.3)
+Teff(B5V) = 15780 K ; median Teff for 200 B5V stars (EEM)
+Teff(B5V) = 15771 K ; ter. stan. HD 4142 (median Teff)
+Teff(B5V) = 15750 K ; pri. stan. rho Aur (median Teff)
+Teff(B5V) = 15700 K ; Habets81
+Teff(B5V) = 15606 K ; ter. stan. nu And (median Teff)
+Teff(B5V) =  15600 K ; Chavez95 (+100-200K)
+Teff(B5V) =  15400 K ; Schmidt-Kaler82
+Teff(B5V) =  15400 K ; Bohm-Vitense81
+Teff(B5V) = 15346 K ; Bessell98
+Teff(B5V) = 15341 K ; ter. stan. HD 21278 (single Teff based on U-B)
+Teff(B5V) =  15310 K ; Theodossiou90
+Teff(B5V) = 15205 K ; deJagerNieuwenhuijzen87 (logTeff=4.182)
+Teff(B5V) = 15042 K ; U-B=-0.581 => Teff(Bessell98)
+Teff(B5V) =  15000 K ; Crowther97/Fig.3 
+Teff(B5V) =  15000 K ; GrayCorbally09
+Teff(B5V) = 14791 K ; ter. stan. psi^2 Aqr (median Teff)
+Teff(B5V) = 14791 K ; Simon-Diaz17 for B5V (N=9)
+Teff(B5V) = 14753 K ; sec. stan. HD 36936 (single Teff based on U-B)
+Teff(B5V) =  14744 K ; B-V=-0.156 => Teff(Napiwotzki93)
+Teff(B5V) = 14541 K ; sec. stan. kap Hya (single Teff based on U-B)
+Teff(B5V) =  14203 K ; Flower96 Teff for B-V=-0.16
+Teff(B5V) =  14200 K ; Blackwell80
+Teff(B5V) = 14105 K ; ter. stan. HD 14372 (single Teff based on U-B)
+Teff(B5V) =  14000 K ; GrayCorbally94
+=> adopt Teff(B5V) = 15700 K (logT = 4.196) [last updated 9/16/2019]
+
+[EEM 9/16/2019: put significant weight on pri. stan. rho Aur, which has typical colors;
+although the sec and ter standards seem somewhat cooler]
+
+Mv(B5V) = +0.54 mag ; HIP_25025 B5V plx=5.046 mas, Vmag=7.094,E(B-V)=0.021
+Mv(B5V) = -0.32 mag ; HIP_49835 B5Vnn plx=3.849 mas, Vmag=7.088,E(B-V)=0.107
+Mv(B5V) = -0.33 mag ; Upper Sco main sequence (B-V=-0.156, rms=+-0.39 mag)
+Mv(B5V) =  -0.34 mag ; Habets81
+Mv(B5V) = -0.36 mag ; HIP_14566 B5V plx=5.409 mas, Vmag=6.321,E(B-V)=0.113
+Mv(B5V) = -0.43 mag ; HIP_37765 B5V plx=3.903 mas, Vmag=6.736,E(B-V)=0.040
+Mv(B5V) = -0.48 mag ; HIP_35893 B5V plx=4.466 mas, Vmag=6.288,E(B-V)=0.007
+Mv(B5V) = -0.48 mag ; HIP_73500 B5V plx=4.077 mas, Vmag=6.700,E(B-V)=0.076
+Mv(B5V) = -0.58 mag ; sec. stan. kap Hya (see below)
+Mv(B5V) = -0.58 mag ; ONC main sequence (B-V=-0.156, rms=+-0.48 mag)
+Mv(B5V) = -0.59 mag ; HIP_95400 B5V plx=4.276 mas, Vmag=6.516,E(B-V)=0.084
+Mv(B5V) = -0.6  mag ; HD 219688 (Jaschek98)
+Mv(B5V) = -0.75 mag ; HIP_78540 B5V plx=4.700 mas, Vmag=6.385,E(B-V)=0.160
+Mv(B5V) = -0.86 mag ; pri. stan. rho Aur (see below)
+Mv(B5V) = -0.87 mag ; median Mv for B5V calc using Kervella19 HIP & Gaia DR2
+Mv(B5V) = -1.1  mag ; GrayCorbally09
+Mv(B5V) = -1.2  mag ; Schmidt-Kaler82
+Mv(B5V) = -1.21 mag ; Wegner07
+Mv(B5V) = -1.22 mag ; HIP_55350 B5V plx=4.037 mas, Vmag=6.410,E(B-V)=0.212
+Mv(B5V) = -1.27 mag ; HIP_37823 B5V plx=3.654 mas, Vmag=6.007,E(B-V)=0.029
+Mv(B5V) = -1.88 mag ; sec. stan. nu And (see below, SB, so an unresolved binary)
+=> adopt Mv(B5V)   = -0.85  mag [updated 12/27/2020]
+=> adopt M_Ks(B5V) = -0.433 mag = Mv - (V-Ks) = -0.85 - -0.417 [updated 12/30/2020]
+
+BCv(B5V) =  -1.65 mag ; Habets81
+BCv(B5V) = -1.480 mag ; Code76(Teff=15700K, set so BCv(5772K)=-0.085)
+BCv(B5V) = -1.436 mag ; Flower96(Teff=15700K, set so BCv(5772K)=-0.085)
+BCv(B5V) =  -1.33  mag ; Schmidt-Kaler82(BCv=-1.46 + 0.13 offset)
+BCv(B5V) = -1.340 mag ; LanzHubeny07(Teff=15700K,logg=4.0,Z/Zsun=1)
+BCv(B5V) = -1.338 mag ; Bessell98(ATLAS9,logg=4.0,Teff=15700K, set so BCv(5772K)=-0.085)
+BCv(B5V) = -1.313 mag ; Balona94(Teff=15700K, set so BCv(5772K)=-0.085)
+BCv(B5V) = -1.277 mag ; Bertone04(ATLAS,Teff=15700K, set so BCv(5772K)=-0.085)
+=> adopt BCv(B5V) = -1.34 [updated 9/16/2019, adjusted so that BCv(5772K)=-0.085]
+
+logL(B5V) = 2.772 dex ; Mv = -0.85, BCv=-1.34 => Mbol = -2.190
+logL(B5V) = 2.697 dex ; logL/Teff trend for OB dwarf EBs (Torres10; Teff=15700K)
+=> adopt logL(B5V) =  2.772 dex [updated 12/27/2020]
+=> adopt Mbol(B5V) = -2.190 mag [updated 12/27/2020]
+
+Mass(B5V) = 3.94 Msun ; David15 B5 MS (rms=0.49 Msun; N=5)
+Mass(B5V) =  4.36 Msun ; Harmanec88
+Mass(B5V) = 4.39 Msun ; Chulkov22 fit for M_G=-0.85 (assuming G-V=0)
+Mass(B5V) = 4.42 Msun ; Evans23 Teff vs. Mass fit for Teff=15700K
+Mass(B5V) = 4.524+-0.066 Msun ; Eclipsing binary DI Her B (Torres10)
+Mass(B5V) = 4.575+-0.088 Msun ; Eclipsing binary MU Cas B (Torres10)
+Mass(B5V) = 4.64 Msun ; EEM Mv vs. Mass fit for binaries (Mv=-0.9)
+Mass(B5V) = 4.65 Msun ; EEM Teff vs. Mass fit for binaries (Teff=15700K)
+Mass(B5V) = 4.657+-0.095 Msun ; Eclipsing binary MU Cas A (Torres10)
+Mass(B5V) =  4.75 Msun ; Habets81
+Mass(B5V) = 4.78 Msun ; EEM logL vs. Mass fit for binaries (logL=2.792)
+Mass(B5V) = 4.79 Msun ; Ekers18 ML calibration for logL=2.792
+Mass(B5V) = 4.83 Msun ; Bertelli09 solar tracks Teff=15700K,logL=2.792
+Mass(B5V) = 5.17+-0.11 Msun ; Eclipsing binary DI Her A (Torres10)
+Mass(B5V) = 5.273+-0.091 Msun ; Eclipsing binary U Oph A (Torres10)
+=> adopt Mass(B5V) = 4.7 Msun [updated 1/2/2020]
+
+Rad(B5V) = 3.287 Rsun ; Teff=15700K, logL=2.772
+=> adopt Rad(B5V) = 3.287 Rsun [updated 12/27/2020]
+
+# Primary Standard
+
+rho Aur = HD 34759 = HR 1749 = HIP 25048
+  B3: Cannon,1930MNRAS..90..523E
+  B3V: Cucchiaro76(S2/68)
+  B3/4: Kyritsis22
+  B4V: Negueruela24(stan)
+  B4/6: 1931ApJ....74..225S
+ *B5V: 1949ApJ...110..498S(B5),JM53(stan),Lesh68(stan),Hiltner69(stan),MK73(dagger stan.)
+  B5IV: Miczaika51
+
+  The MK73 dagger B5V standard, but surprisingly rarely mentioned as a
+  standard after 1973. Negueruela24 Appendix C.7: "ρ Aur is the
+  primary B5V standard in Morgan & Keenan (1973), where the
+  intermediate spectral type B4 is not used. However, if B4 is used, ρ
+  Aur should belong to this type (see Appendix B.1 and Fig. B.1). For
+  this reason, we have provided other standards, more typical of the
+  type (see Table A.1). If B4 is not used, ρ Aur should be included as
+  a B5 V standards to account for the diversity within the type."
+  Mermilliod91: V=5.218+-0.004, B-V=-0.149+-0.009, U-B=-0.577+-0.008
+  => updated Q-method (10/10/2011) => (B-V)o=-0.156, (U-B)o=-0.581,
+  E(B-V)=0.007, Av=0.024. E(B-V)=0.033(Kervella19,STILISM), but
+  adopting the Q-method value of E(B-V)=0.007. 2MASS:
+  J=5.437+-0.019(2MASS), H=5.531+-0.018(2MASS),
+  Ks=5.581+-0.016(2MASS). V-Ks = (5.218 - 3.1*0.007) - (5.581 -
+  0.382*0.007) = -0.382. VanLeeuwen07 plx = 6.16 +- 0.36 mas =>
+  162+-10 pc. Mv = -0.86 +- 0.13 mag.  Teffs: 14454K(Simon-Diaz17),
+  15042K(EEM,U-Bo=>Bessell98), 15311K(EEM,Hauck97 phot. =>
+  Napiwotski93 calibration), 15750K(Philip80), 15859K(EEM,Hauck97
+  phot. => BalonaShobbrook84 beta calibration), 15910K(EEM,Hauck97
+  phot. => Balona94 calibration), 15995K(EEM,B-Vo=>Bessell98) =>
+  median Teff = 15750K.
+
+# Secondary Standards
+
+kap Hya = HD 83754 = HR 3849 = HIP 47452
+  B3: Cannon
+  B3/5IV/V: Houk88
+  B4V:: 1930MmMtS...2....1R
+ *B5V: MK43(stan),1949ApJ...110..498S(B5),JM53(stan),Buscombe65(B5Vn),Lesh68,Houk(stan),Cucchiaro76(S2/68),Garrison77(stan),Zorec09
+
+  I'm confused with the Houk88 classification as it is mentioned in
+  the opening text to the Michigan Atlas as a B5V standard (presumably
+  this was an oversight).  Kap Hya was the B5V standard in the
+  original MK43. Mermilliod91: V=5.053+-0.010, B-V=-0.149+-0.018,
+  U-B=-0.551+-0.015 => updated Q-method (10/10/2011) => consistent
+  with negligible reddening (E(B-V)=-0.001) => (B-V)o=-0.149,
+  (U-B)o=-0.551, E(B-V)=0.000, Av=0.000. 2MASS: J=5.355+-0.026(2MASS),
+  H=5.418+-0.051(2MASS), Ks=5.427+-0.018(2MASS).  V-Ks = 5.053 - 5.427
+  = -0.374. VanLeeuwen plx = 7.48+-0.30 mas => 134+-5 pc. Mv =
+  -0.58+-0.09 mag. Teffs: 14541K(U-Bo=>Bessell98).
+
+HD 36936 = Paranago 1664 = Cl* NGC 1981 AR 83 = TYC 4774-917-1 = Gaia DR3 3209653043398183808
+  B3: Woolf04
+  B3/5V: Houk99
+ *B5V: 1966VA......8...83M,Abt68,Schild71,Abt77,MK78,Keenan85,GrayAtlas
+  B5: Sharpless52
+  B6V: 1983TrLen..38...62D
+  B7: Bernacca67
+  B8: Cannon
+
+  Walker69: V=7.590, B-V=-0.130, U-B=-0.550 => Updated Q-method
+  (4/8/2022) => (B-V)=-0.152, (U-B)o=-0.564, E(B-V)=0.022, Av=0.072.
+  E(B-V)=0.1913+-0.0142(TIC/Stassun19), seems ways too high given
+  colors.  E(B-V)=0.10(Heiles00).  Teffs: 14753K(U-Bo=>Bessell98).
+  2MASS: J=7.775+-0.024(2MASS), H=7.857+-0.044(2MASS),
+  Ks=7.822+-0.023(2MASS).  (V-Ks)o = (7.590 - 3.1*0.022) - (7.822 -
+  0.382*0.022) = -0.292.
+
+# Tertiary Standards
+
+nu And = HD 4727 = HIP 3881 = HR 226 = BD+40_171
+  B3: Cannon
+  B3/4: Kyritis22
+  B4V: Zorec09
+ *B5V: JM53(stan),Jaschek64(all),Lesh68(stan),Cowley72(stan),Hoffleit91
+  B5V+F8V: Pourbaix04(SB9)
+  B3: Cannon
+
+  Spectroscopic binary - F8 companion. I haven't found a delta(V)
+  estimate, but if both are typical MS stars then del(V) ~ 4.9, hence
+  only ~1% of the V-band light is probably contamination from the F8
+  companion, and hence the UV/vis/near-IR colors/mags are probably
+  barely affected by "B". JohnsonHarris54 UBV standard.
+  V=4.53(JohnsonHarris54/N=5), V=4.530+-0.010(Mermilliod91) => adopt
+  V=4.53.  B-V=-0.149+-0.007(Mermilliod91),
+  B-V=-0.15(JohnsonHarris54/N=5) => adopt B-V=-0.149.
+  U-B=-0.58(JohnsonHarris54/N=5), U-B=-0.577+-0.005(Mermilliod91) =>
+  adopt U-B=-0.577.  Using Mermilliod91 photometry => Updated Q-method
+  (10/10/2011) => (B-V)o=-0.156, (U-B)o=-0.581, E(B-V)=0.007,
+  Av=0.024. E(B-V)=0.014(Kervella19,STILISM). Hauck97 ubvy and
+  Castelli91 dereddening, I get (b-y)o = -0.109, e(b-y)=0.037. logN_HI
+  = 19.61 (Hobbs78), using Mathis & Savage 1979 H_HI/E(B-V) relation,
+  this suggests E(B-V) = 0.008, in good agreement with the revised
+  Q-method estimate (E(B-V) = 0.007 mag). 2MASS:
+  H=4.892+-0.029(2MASS), Ks=4.890+-0.020(2MASS). (V-Ks)o =
+  (V-Av)-(Ks-A_Ks) = (4.530 - 3.1*0.007) - (4.890 - 0.382*0.007) =
+  -0.379.  VanLeeuwen07 plx = 5.28+-0.15 mas => D= 189+-5 pc. Mv =
+  -1.88+-0.06 mag.  Teffs: 15042K(U-Bo=>Bessell98), 15207K(Hauck97
+  phot.=>Napiwotzski93 calibration), 15492K(Hauck97
+  phot.=>BalonaShobbrook84 beta calibration), 15606K(Hauck97
+  phot.=>Balona94 calibration), 15750K(Philip80), 16290K(Zorec09#2),
+  16460K(Zorec09#1) => median Teff = 15606K.
+
+HD 219688 = psi02 Aqr = HR 8858 = HIP 115033
+ *B5V: JM53,Houk
+  B5Vn: Jaschek78(Lesh68),Buscombe69
+  B5: Cannon
+  B7/8V: Houk99
+
+  Jaschek64 has 2 B3V and 4 B5V.  A Houk standard which has a
+  different type in the actual MSS catalog. vsini= 340 km/s!
+  Mermilliod91: V=4.393+-0.011, B-V=-0.150+-0.009, U-B=-0.551+-0.009
+  => updated Q-method (11/26/2012) => (B-V)o=-0.150, (U-B)o=-0.551,
+  E(B-V)=0.000, Av=0.00. Teffs: 14541K(U-Bo=>Bessell98),
+  14791+-100K(Huang10), 15260+-850K(Zorec09) => median Teff = 14791K.
+  logg=3.688+-0.015(Huang10). Note: mistakenly labeled "psi^2 Aql" for
+  a long time in this file! Fixed 12/26/2021.  
+
+HD 14372 = HR 679 = HIP 10924
+ *B5V: JM53(stan),Jaschek78(Lesh68),Guetter68,Garcia89
+  B5: Cannon
+
+  M91: V=6.100+-?, B-V=-0.080+-?, U-B=-0.480+-?.  Updated Q-method
+  (11/25/2012) => (B-V)o=-0.142, (U-B)o=-0.523, E(B-V)=0.062,
+  Av=0.202. Teffs: 14105K(U-Bo=>Bessell98).
+
+HD 4142 = HR 189 = HIP 3478
+ *B5V: Mikzaika51,JM53,Jaschek64(all),Jaschek78(Roman55),Garcia89,Hoffleit91
+  B4V: Lesh68,Crawford71
+  B3: Cannon
+
+  JM53 B5V standard, but not mentioned as B5V standard since. SB.
+  Mermilliod91: V=5.642+-0.024, B-V=-0.122+-0.014, U-B=-0.561+-0.002
+  => updated Q-method (11/26/2012) => (B-V)o=-0.157, (U-B)o=-0.585,
+  E(B-V)=0.035, Av=0.115. Teffs: 15111K(U-Bo=>Bessell98),
+  16430+-940K(Zorec09) => median Teff = 15771K.
+
+HD 21278 = HR 1034 = Cl Melotte 20 774 = HIP 16147 (Alpha Per cluster)
+  B3V: Roman53
+  B4V: Lesh68,Petrie69(B4)
+ *B5V: Jaschek64(all),Morgan71,Abt78,GrayAtlas(stan)
+  B5: Cannon
+  B7: Heckmann56
+
+  SB. M91: V=4.977+-0.005, B-V=-0.093+-0.008, U-B=-0.551+-0.007 =>
+  updated Q-method (11/25/2011) => (B-V)o=-0.161, (U-B)o=-0.598,
+  E(B-V)=0.068, Av=0.221. Teffs: 15341K(U-Bo=>Bessell98).
+
+# Deprecated Standards
+
+HD 198183 = lam Cyg = 54 Cyg = HR 7963
+ *B5V: JM53(stan),Jaschek64(most),Meisel68,Cowley72(stan),Abt81,Slettebak82,Garcia89
+  B6IV: Miczaika51,Lesh68
+  B4V+B7V: Edwards76
+  B5: Cannon
+
+  Spectroscopic binary. JM53 B5V standard, but only mentioned as B5V
+  standard once since (C72).
+
+HD 145792 = HIP 79530 = HR 6042 = V1051 Sco
+ *B5V: Slettebak68,Hiltner69,Jaschek78(Garrison67),Garrison79(stan)
+  B6V: Morris61,Buscombe69
+  B7IV: Bertiau58,Jaschek64(most)
+  B6IV: Houk88(q=1)
+  B8: Cannon
+
+  Primary of 2" binary. SIMBAD calls alpha^2 CVn type star. Upper Sco
+  member.  He-strong star. Given binarity and range of types, probably
+  a Weak Standard.
+
+HD 147701 
+ *B5V: Garrison67,Jaschek78(Garrison79(stan))
+  B6V: Slettebak68
+  B5III: Houk88
+  B8: Cannon
+
+  CCDM: 2.7" binary, V(A)=8.8, V(B)=13.6. Upper Sco member. Heavy
+  E(B-V)?
+
+HD 147933 = Rho Oph C
+  B5V: Jaschek78(Garrison79(stan))
+  B6V: Slettebak68
+  B7V: Abt79,Abt83,Abt86
+  B9n: Buscombe65
+  B9V: Wilson52
+  Cannon: A
+
+  Upper Sco member. Wide disagreement on subtype. 
+
+HD 147888 = HIP 80461 = Rho Oph D = 
+  B5V: Jaschek78(Garrison79(stan)),Slettebak68,Buscombe65
+  B3/4V: Houk88
+  B3V: : Bertiau58,Feast57,Jaschek64(all),Cannon(B3),Abt86
+  B4V: Buscombe69,Neubauer43(B4)
+
+  0.5" binary, delta(V) ~ 1 mag. Upper Sco member. Wide disagreement
+  on subtype. 4/4/2012: I looked at spectrum in the FAST archive.  It
+  is an SB2 - lines from companion visible even at few Angstrom
+  resolution. Not appropriate as a standard. Visually, the unresolved
+  spectrum looks intermediate between B3V (eta UMa) and B5V (kap Hya),
+  I would say B4+-1 V.
+
+HD 142378 = HR 5915
+  B2/3V: Houk88
+  B3V: Garrison67,Slettebak68
+ *B5V: Bertiau58(B5V:),Morris61,Jaschek64(all),Lesh68,Buscombe69,Cowley72(stan),Cannon(B5)
+
+  SB, 0.7" binary. Upper Sco member. Lesh & Cowley disagree by two
+  types with Garrison & Houk.
+
+# Other Stars
+
+pi And = HD 3369 
+  *B5V: Chalonge52, Ahmad52, Slettebak55, Lesh68, Murphy69, Zorec09
+   B5IV/V: Berger58
+   B5IV: Berger62
+
+   SB2 = B5V + B5V + K6V (Pourbaix09 & WDS). AB have period = 413.606
+   day, e=0.56 (Abt05) V(AB) = 4.36. B-V = -0.134+-0.011
+   (Mermilliod91), B-V = -0.16 (Johnson66), U-B = -0.557+-0.008
+   (Mermilliod91), U-B = -0.55 (Johnson66).  Plx = 5.45+-0.31 mas
+   (vanLeeuwen07) => 183+11-10 pc. logN_HI = 20.11 (Welsh90). Using
+   Savage & Mathis (1979) [NH/E(B-V) = 4.8e21 atoms/cm2/mag], then
+   E(B-V) = 0.027. (B-V)o = (B-V) - E(B-V) = -0.134 - 0.027 = -0.161,
+   (U-B)o = (U-B) - 0.72*E(B-V) = -0.557 - 0.72*0.027 = -0.576.
