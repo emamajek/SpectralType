@@ -620,23 +620,26 @@ M_G(M2.5V) =   10.186 ; CD-45 1184 (GaiaDR2)
 M_G(M2.5V) =   10.785 ; CD-17 588B (GaiaDR2)
 
 
+
 M_G(M2.5V) =    9.20 ; G_236-1_ plx=84.3281mas (Kirkpatrick24 d<20pc) (GaiaDR3)
-M_G(M2.5V) =   9.30  ; deprecated stan. GJ 381B (GaiaDR3)
-M_G(M2.5V) =    9.39 ; HD_50281_B_ plx=114.2911mas (Kirkpatrick24 d<20pc) (GaiaDR3)
+M_G(M2.5V) =   9.38 ; deprecated stan. GJ 381 = HIP 49969 ([Fe/H]=-0.11) (GaiaDR3)
+M_G(M2.5V) =   9.39 ; pri. stan. GJ 250B = HD 50281B ([Fe/H]=+0.02) (GaiaDR3)      
 M_G(M2.5V) =    9.41 ; HD_331161_B_ plx=71.6836mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.41 ; CD-40_9712_ plx=168.9965mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.54 ; Wolf_1056_ plx=78.8965mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.55 ; BD+43_2796_ plx=104.9147mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.55 ; G_244-47_ plx=84.0554mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.59 ; G_222-11_ plx=105.6903mas (Kirkpatrick24 d<20pc) (GaiaDR3)
+M_G(M2.5V) =   9.59 ; sec. stan. GJ 226 = HIP 29277 ([Fe/H]=-0.06) (GaiaDR3)       
 M_G(M2.5V) =    9.59 ; HD_98712_B_ plx=76.1918mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =    9.64 ; G_3-14_ plx=88.3060mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =  9.75 (+-0.08sem,+-0.55stdev) ; Kirkpatrick24 median d<20pc M2.5 optical types (N=76)
 M_G(M2.5V) =    9.79 ; GJ_3452_ plx=78.1626mas (Kirkpatrick24 d<20pc) (GaiaDR3)
-M_G(M2.5V) =    9.83 ; Ross_104_ plx=148.1986mas (Kirkpatrick24 d<20pc) (GaiaDR3)
-M_G(M2.5V) =    9.90 ; G_262-15_ plx=123.6547mas (Kirkpatrick24 d<20pc) (GaiaDR3)
+M_G(M2.5V) =   9.83 ; exemplar GJ 408 = HIP 53767 ([Fe/H]=-0.10) (GaiaDR3)
+M_G(M2.5V) =   9.90 ; exemplar GJ 793 = HIP 101180 ([Fe/H]=-0.07) (GaiaDR3)        
 M_G(M2.5V) =    9.91 ; G_181-39_ plx=81.7394mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   10.02 ; L_678-39_ plx=105.9789mas (Kirkpatrick24 d<20pc) (GaiaDR3)
+M_G(M2.5V) =  10.05 ; exemplar GJ 674 = HIP 85523 ([Fe/H]=-0.19) (GaiaDR3)       
 M_G(M2.5V) =   10.09 ; Ross_730_ plx=113.2521mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   10.30 ; Ross_10_ plx=75.8856mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   10.40 ; TYC_4618-116-1_ plx=80.0241mas (Kirkpatrick24 d<20pc) (GaiaDR3)
@@ -647,9 +650,7 @@ M_G(M2.5V) =   10.52 ; G_23-24_ plx=75.2548mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   10.65 ; UCAC4_439-049099_ plx=83.6782mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   10.88 ; BD-17_588_A_ plx=145.6922mas (Kirkpatrick24 d<20pc) (GaiaDR3)
 M_G(M2.5V) =   11.19 ; CD-30_731_ plx=106.6096mas (Kirkpatrick24 d<20pc) (GaiaDR3)
-
-
-
+=> adopt M_G(M2.5V) = 9.75 [updated 11/1/2026] (GaiaDR3) 
 
 Mv(M2.5V) =   10.85 ; Kirkpatrick94/Table8
 Mv(M2.5V) =   10.80 ; Kirkpatrick94
@@ -663,8 +664,8 @@ Mv(M2.5V) =  10.44 ; EEM polynomial fit to Reid CNS3 data for V-Ks=4.43
 Mv(M2.5V) =  10.38 ; Koen10 median d<25pc M2.5V
 Mv(M2.5V) = 10.37 ; sec. stan. GJ 250B
 Mv(M2.5V) = 10.33 ; deprecated stan. GJ 381
-=> adopt Mv(M2.5V)   = 10.61 mag [updated 12/10/2020] (M_Ks=6.18, V-Ks=4.43)
-=> adopt M_G(M2.5V)  =  9.59 mag [updated 12/10/2020] (Mv=10.61, G-V=-1.02)
+=> adopt Mv(M2.5V) = 10.61 [updated 12/10/2020] (M_Ks=6.18, V-Ks=4.43)
+=> adopt M_G(M2.5V) = 9.59 [updated 12/10/2020] (Mv=10.61, G-V=-1.02)
 
 
 M_J(M2.5V) =   6.05 ; HD_98712_B_ plx=76.1918mas (Kirkpatrick24 d<20pc)
@@ -1208,10 +1209,11 @@ GJ 381 = HIP 49969 = LHS 2230 = NLTT 23666 = G 53-28 = G 162-24 = G 55-2 = L 968
  *M2.5V: Walker83,Kirkpatrick91(pri),Reid95,Henry02,Reid04,Kirkpatrick(GrayCorbally09)(pri),Alonso-Floriano15("reference" stan.)
   M3V: Boeshaar76(non-stan),Bidelman85
 
-  Going to deprecate this one as it is a tight del(K)~0.85mag binary.
-  SIMBAD has GJ 381 and GJ 381 B included in same entry as it is a
-  tight binary WDS J10121-0241AB = ** DEL 3. WDS lists DEL 3 binary
-  with epoch 2023 separation 0.2", with mag1=9.9, mag2=10.9. Mann19
+  Even thought it was a Kirkpatrick91 primary standard, I'm going to
+  deprecate this one as it is a tight del(K)~0.85mag binary.  SIMBAD
+  has GJ 381 and GJ 381 B included in same entry as it is a tight
+  binary WDS J10121-0241AB = ** DEL 3. WDS lists DEL 3 binary with
+  epoch 2023 separation 0.2", with mag1=9.9, mag2=10.9. Mann19
   tabulates numerous delta(magnitude) values for the binary in
   multiple bands, notably 3 very accurate K-continuum values are
   listed at 3 different epochs: del(K)=0.827+-0.010, 0.846+-0.010,

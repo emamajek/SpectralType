@@ -54,7 +54,7 @@ Gray01/03/06 list 16 nearby G4V stars. Median HIP colors:
 (B-V)(G4V) =   0.68 ; HD_171665_ G4V plx=33.1479mas, Mv=5.0622
 (B-V)(G4V) =  0.684 ; 16 Gray01/03/06 (+-0.006 sem, +-0.022 stdev)
 (B-V)(G4V) =  0.685 ; trend Gray G4Vs xHIP [Fe/H] vs. B-V 
-(B-V)(G4V) =  0.690 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
+(B-V)(G4V) =  0.687 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
 (B-V)(G4V) =   0.69 ; HD_117939_ G4V plx=33.1088mas, Mv=4.8697
 (B-V)(G4V) =   0.69 ; HD_207700_ G4V plx=26.0873mas, Mv=4.5121
 (B-V)(G4V) =  0.696 ; exemplar HD 207700 = HIP 108158 ([Fe/H]=+0.04) 
@@ -494,9 +494,13 @@ HD 171665 = GJ 9630 = HIP 91287 = NLTT 46725 = SPOCS 806 = 2MASS J18371283-25401
 
    V=7.40(TYC), V=7.412+-0.012(ASCC-2.5), V=7.42(Stoy63/N=4),
    V=7.43(HIP), V=7.435+-0.015(Mermilliod91), V=7.438147(GaiaDR3),
-   V=7.45(Corben72/N=4) => adopt V=7.435.  B-V=0.68(Corben72/N=4),
-   B-V=0.687+-0.005(HIP), B-V=0.690+-0.010(Mermilliod91),
-   B-V=0.70(Stoy63/N=4), B-V=0.741+-0.030(TYC), V-Ic=0.74(HIP),
+   V=7.45(Corben72/N=4) => adopt V=7.435.
+   B-V=0.68(Corben72/N=4),
+   B-V=0.687+-0.005(HIP),
+   B-V=0.690+-0.010(Mermilliod91),
+   B-V=0.70(Stoy63/N=4),
+   B-V=0.741+-0.030(TYC),
+   V-Ic=0.74(HIP),
    U-B=0.19(Mermilliod91), U-B=0.19(Corben72/N=4), GaiaEDR3:
    plx=33.1479 0.0235mas, G=7.264232+-0.002767, E(BP/RP)=1.204,
    Bp-Rp=0.847050, Bp-G=0.337854, G-Rp=0.509195. J=6.194+-0.019(2M),
@@ -530,8 +534,8 @@ HD 171665 = GJ 9630 = HIP 91287 = NLTT 46725 = SPOCS 806 = 2MASS J18371283-25401
  (W1-W2)(G4V) =   0.108 +- 0.052 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)(WISE)
  (W1-W3)(G4V) =  -0.001 +- 0.047 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)(WISE)
  (W1-W4)(G4V) =   0.057 +- 0.063 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)(WISE)
-    (B-V)(G4V) =   0.690 +- 0.010 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
-    (U-B)(G4V) =   0.190 +- 0.010 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
+    (B-V)(G4V) =   0.687 +- 0.005 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
+    (U-B)(G4V) =   0.19 +- 0.01 ; exemplar HD 171665 = GJ 9630 ([Fe/H]=-0.03)
 
 HD 207700 = HIP 108158 = SPOCS 946 = NLTT 52323 = 2MASS J21544520-7326185
   *G4V: Gray06
@@ -580,19 +584,28 @@ HD 207700 = HIP 108158 = SPOCS 946 = NLTT 52323 = 2MASS J21544520-7326185
  (W1-W4)(G4V) =   0.008 +- 0.063 ; exemplar HD 207700 = HIP 108158 ([Fe/H]=+0.04) (WISE)
     (B-V)(G4V) =   0.696 +- 0.005 ; exemplar HD 207700 = HIP 108158 ([Fe/H]=+0.04)  
     (U-B)(G4V) =   0.250 +- 0.010 ; exemplar HD 207700 = HIP 108158 ([Fe/H]=+0.04) 
- 
+
+HD 117939 = HIP 66238 
+   G3V: Adams35,Houk82
+  *G4V: Evans59,Gray06
+
+   Vmag=7.294+-0.007(Mermilliod91/Nobs>8),
+   B-V=0.670+-0.011(Mermilliod91/Nobs>8),
+   U-B=0.121+-0.018(Mermilliod91/Nobs=4).  Metallicities:
+   [Fe/H]=-0.21+-0.03(Valenti05), [Fe/H]=-0.22+-0.05(Bensby14),
+   [Fe/H]=-0.23+-0.02(Favata97), [Fe/H]=-0.29(qHolmberg09).  Median
+   publshed Teff = 5671K (PASTEL, N=5).  Old high velocity star:
+   Holmberg09 lists U,V,W = 107, -40, -29 km/s, Takeda07 estimates age
+   of 10.36 (7.92-12.64) Gyr.  plx=33.1088mas => Mv=4.89
+
+   (B-V)(G4V) = 0.670 +-0.011 ; exemplar HD 117939 = HIP 66238 ([Fe/H]=-0.22)
+   (U-B)(G4V) = 0.121 +-0.018 ; exemplar HD 117939 = HIP 66238 ([Fe/H]=-0.22)
+   Teff(G4V) = 5671 K ; exemplar HD 117939 = HIP 66238 ([Fe/H]=-0.22)
+   Mv(G4V) = 4.89  ; exemplar HD 117939 = HIP 66238 ([Fe/H]=-0.22)
+
 # Other Stars
 
 Morgan65 did not classify any Hyads as G4V.
-
-HD 117939
-   G3V: Adams35, Houk82
-  *G4V: Evans59, Gray06
-
-   [Fe/H]=-0.29 (Holmberg09), -0.23 (Favata97), -0.21 (Valenti05),
-   Mv=4.90. Median publshed Teff = 5671 K (PASTEL, N=3). Old high
-   velocity star: Holmberg09 lists U,V,W = 107, -40, -29 km/s,
-   Takeda07 estimates age of 10.36 (7.92-12.64) Gyr.
 
 HD 178428 = HR 7260
    G4V: Adams35
@@ -617,7 +630,6 @@ HD 178428 = HR 7260
    to typical MS stars. 
    PASTEL: <Teff> = 5706K(N=10), <logg>=4.05(N=9), <[Fe/H]>=-0.20.
 
-
 HD 224465 = GJ 4382 = HIP 118162 = 2MASS J23580679+5026516 = Gaia DR3 1940954617956840192
    G2V: Adams35
   *G4V: Gray03
@@ -626,8 +638,6 @@ HD 224465 = GJ 4382 = HIP 118162 = 2MASS J23580679+5026516 = Gaia DR3 1940954617
    SB. GaiaDR3: plx=40.7348+-0.0558mas(GaiaDR3),
    G=6.570978+-0.002758(GaiaDR3) => M_G=4.62.  Soubiran22/PASTEL:
    Teff=5742K, logg=4.40, [Fe/H]=+0.08.
-
-   
 
 # Search for another candidate G4V standard?
 
@@ -641,7 +651,7 @@ HD 27989:  1962Obs....82...29J, 1969PASP...81..643C
 HD 42618:  1935ApJ....81..187A, 1955ApJS....2..195R
 HD 68017:  1935ApJ....81..187A, 1955ApJS....2..195R
 HD 86728:  1935ApJ....81..187A, 1955ApJS....2..195R, 2003AJ....126.2048G
-HD 117939: 1959MNRAS.119..638E, 2006AJ....132..161G
+HD 117939: 1959MNRAS.119..638E, 2006AJ....132..161G [exemplar]
 HD 128620: 2006AJ....132..161G, 1937AnHar.105...45H
 HD 178428: 1935ApJ....81..187A, 2006AJ....132..161G
 HD 179958: 1955ApJS....2..195R, 1968AJ.....73..350M
