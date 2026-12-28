@@ -8,12 +8,57 @@ Strassmeier90 stan: HR 3259 (=HR 69830) - G7.5V
 
 (G-Ks)(G7.5V) = 1.55 ; interp value for Kirkpatrick24 G7.5Vs d<20pc 
 
-# Variant
+# Variant Standard
 
-HD 196761 = HR 7898 = Gl 796 
-  G7.5IV-V: Keenan88,Keenan89
+HD 196761 = GJ 796 = HR 7898 = HIP 101997 = 2MASS J20401173-2346262
+  G7V: Adams35
+ *G7.5IV-V: Keenan88,Keenan89
+  G8V: Wilson62,Evans66,Gray06 
+  G8: Bidelman85
 
-HD 69830 = HR 3259 = GJ 302
-  see notes in G8V.txt
+  B-V=0.719(HIP), Vmag=6.36(HIP).  H=4.810+-0.044(2MASS,qflg=A),
+  Ks=4.597+-0.016(2MASS,qflg=A). 2MASS J is qflg=D.
+
+# Deprecated Standard
+
+HD 69830 = GJ 302 = HIP 40693 = HR 3259 = LHS 245 = Lalande 16304 = Gaia DR3 5726982995343100928 
+  G7.5V: Keenan80,Keenan83
+  G8V: Roman55
+ *G8:V : Keenan89,Keenan00
+  G8+V: Gray06
+  G9: Bidelman85
+  K0V: Adams35,Houk88
+
+  (notes tracked in G8V.txt) Roughly solar metallicity
+  ([Fe/H]=-0.03;Soubiran22) famous exoplanet host (3 Neptune-like
+  planets + debris disk).  The ":" indicates
+  uncertainty. V=5.95(HIP/TYC), V=5.959016(GaiaDR3/synth),
+  V=5.968+-0.024(Mermilliod91), V=5.98(Cowley67), V=6.00(Johnson66) =>
+  adopt V=5.96. B-V=0.751(Just08), B-V=0.754+-0.009(HIP),
+  B-V=0.757+-0.006(Mermilliod91), B-V=0.76(Johnson66,Cowley67) =>
+  adopt B-V=0.757+-0.006(Mermilliod91). U-B=0.32(Johnson66),
+  U-B=0.34(Cowley67), U-B=0.342+-0.023(Mermilliod91),
+  V-Rc=0.421(Just08), V-Rc=0.4288(GaiaDR3/synth), R-Ic=0.375(Just08),
+  V-Ic=0.796(Just08), V-Ic=0.79+-0.02(HIP),
+  V-Ic=0.8249(GaiaDR3/synth). g-r=0.574(Just08), r-i=0.154(Just08),
+  All 2MASS photometry is poor, but Ks has reasonable errors:
+  Ks=4.165+-0.036(2MASS, but flag="E") => (V-Ks) = 5.96 - 4.165(2MASS)
+  = 1.795. PASTEL: <Teff> = 5442K(N=24), logg=4.52(N=22),
+  [Fe/H]=-0.02(N=20). Soubiran22/PASTEL mean values: Teff=5423+-9K,
+  logg=4.50+-0.03, [Fe/H]=-0.03+-0.01. GaiaDR3:
+  G=5.755219+-0.002789(GaiaDR3), Bp-Rp=0.936225(GaiaDR3),
+  Bp-G=0.384424(GaiaDR3), G-Rp=0.551801(GaiaDR3),
+  plx=79.4953+-0.0400mas(GaiaDR3) => Mv=5.46, M_G=5.260(GaiaDR3),
+  M_Ks=3.67(2MASS,GaiaDR3). G-V = 5.755219(GaiaDR3) - 5.96 = -0.205.
+  Mass estimates: Mass=0.70+-0.34Msun(Ghezzi10_#1),
+  Mass=0.849+-0.011Msun(Takeda07),
+  Mass=0.860+-0.120Msun(Valenti05_#1),
+  Mass=0.87+-0.035Msun(Valenti05_#2),
+  Mass=0.8891+-0.0597Msun(Anders19), Mass=0.89+-0.025Msun(Ramirez12),
+  Mass=0.89+-0.03Msun(Brewer16), Mass=0.90+-0.10Msun(Ghezzi10_#2),
+  Mass=0.906+-0.0215Msun(Ramirez13), Mass=0.93+-0.02Msun(Luck17),
+  Mass=0.93+-0.02Msun(Maldonado19), Mass=0.930+-0.120Msun(Stassun19),
+  Mass=0.94+-0.025Msun(Casagrande11_Padova) => Mass=0.895Msun (+-0.008
+  sem, +-0.037 stdev).
 
 
