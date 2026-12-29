@@ -1,11 +1,90 @@
 O9.2V
 
+Sota14 added new subtype (Sec. 3.1), and notably shifted the old O9V standard to O9.2V,
+however they did not explicitly list any standards, but they show spectra of some examples
+in Figure 1: HD 5005D (O9.2V), HD 46202 (O9.2V), ALS 15206 (O9.2V), HD 12323 (ON9.2V).
+MaizApellaniz16 appears to be the first paper that explicitly listed O9.2 standards for a range of
+luminosity classes.
+
+MaizApellaniz16 standards: HD 46202 - O9.2V
+                           HD 12323 - O9.2V 
+
 Holgado22 classified 2 stars as O9.2V: HD 46202 & HD 5005 D
-(however HD 46202 is considered a O9V standard elsewhere, see O9V.txt)
+(however HD 46202 was historically considered a O9V standard prior to Sota11). 
+
+(B-V)(O9.2V) = -0.302 ; variant standard HD 12323 (ON9.2V)
+(B-V)(O9.2V) = -0.305 ; pri. stan. HD 46202
+=> adopt (B-V)(O9.2V) = -0.305 [updated 12/1/2026]
+
+(U-B)(O9.2V) = -1.075 ; variant standard HD 12323 (ON9.2V)
+(U-B)(O9.2V) = -1.084 ; pri. stan. HD 46202
+=> adopt (U-B)(O9.2V) = -1.08 [updated 12/1/2026] 
 
 Teff(O9.2V) = 34900 K ; Holgado24 median O9.7V (N=2)
 
 logg(O9.2V) = 4.06 ; Holgado24 median O9.7V (N=4) logg corrected for rotational effects
+
+# Primary Standards
+
+HD 46202 = Cl* NGC 2244 JOHN 6 = ALS 8991 = MCW 438
+  O8.5: 1959PASP...71...32H
+  O9III: 1985CBVMS.C......0V 
+  O9V: JM53,Morgan65,Conti71,Walborn71,MK78(stan),Keenan85,Walborn90(stan),GrayAtlas,2009A&A...502..937M
+  O9V((f)): Massey95 
+ *O9.2V: Sota14,Holgado20
+  O9.5V: 2005A&A...439..309P,Martins11,Sota11(stan)
+  O9.5III: 1957MmRAS..68....1F
+  B0V: 1987PASP...99.1050P 
+
+  HD 46202 was O9V standard (MK78,Walborn90), then Sota shifted it to
+  O9.5V standard (Sota11) then back to intermediate type O9.2V
+  (Sota14), and MaizApellaniz16 adopted it as one of two O9.2V
+  standard stars.  HD 46202 does appear to be somewhat cooler and
+  redder than 10 Lac. Sota14 notes "This star was classified as O9.5V
+  in Paper I [Sota11] and is now an O9.2V. E.J. Aldoretta et al. (in
+  preparation) have recently discovered a companion with a separation
+  of 86.7mas and a delta(mag) of 2.166."  Distance to NGC 2244 is 1660
+  pc (Dias+2001 catalog) => plx = 0.602 mas. Hence, Mv ~ -4.48, logL ~
+  4.92.  Aschenbrenner23(2023A&A...671A..36A) Appendix C has a
+  detailed discussion on the distance to HD 46202 and HD 258691 in NGC
+  2244 - they estimate a distance to NGC 2244 of d=1464+94-84pc(1sigma
+  st.dev.)+24-22pc(s.e.m.).  V=8.186+-0.015(Mermilliod91),
+  B-V=0.178+-0.011(Mermilliod91), U-B=-0.737(Mermilliod91) => updated
+  Q-method (1/2020) => (B-V)o=-0.305, (U-B)o=-1.084, E(B-V)=0.483,
+  Av=1.562.  Teffs:
+  22666K(22498,22857;GaiaDR3/GSP-Phot_AENEAS;discrepent!),
+  28952K(Corot12), 31309K(U-Bo=>Bessell98), 31500K(Daflon94),
+  33000+-2000K(Mahy11), 33500K(Fitzpatrick07), 33500K(Martins11),
+  34100+-600K(Briquet12), 35900K(Snow94) => median = 33250K.
+  logg=3.92+-0.14(Fitzpatrick07). Mass=23.0Msun(Snow94).
+  logL=4.85(Mahy11).
+
+  (B-V)(O9.2V) = -0.305 ; pri. stan. HD 46202
+  (U-B)(O9.2V) = -1.084 ; pri. stan. HD 46202
+  Teff(O9.2V) = 33250 K ; pri. stan. HD 46202 
+  logg(O9.2V) = 3.92 ; pri. stan. HD 46202
+
+# Variant Standard
+
+HD 12323 = BD+54 441
+  O9V: Bisiacchi82,Mathys89
+  ON9V: Walborn73
+ *ON9.2V: Sota14,MaizApellaniz(in O9.5V box, see notes)
+  ON9.5V: Sota11
+
+  Sota14: "HD 12 323. This star was classified as ON9.5V in Paper I
+  [Sota11] and is now an ON9.2V." Then the star was subsequently
+  adopted by MaizApellaniz16 as O9.5V standard - as they put it in the
+  O9.5V standard box but do not explicitly list the type with any
+  qualifiers, I assume they adopt the classification from Sota14.
+  V=8.900+-0.000(Mermilliod91/N>7),
+  B-V=-0.101+-0.064(Mermilliod91/N>7),
+  U-B=-0.930+-0.000(Mermilliod91/N>7) => (B-V)o=-0.302, (U-B)o=-1.075,
+  E(B-V)=0.201, Av=0.649 [however note large errors on B-V].
+
+  (B-V)(O9.2V) = -0.302 ; variant standard HD 12323 (ON9.2V)
+  (U-B)(O9.2V) = -1.075 ; variant standard HD 12323 (ON9.2V)
+
 
 # Exemplar 
 
@@ -19,7 +98,11 @@ HD 5005 D = Cl* NGC 281 HMR 1 = ADS 719 D = ALS 6388 = LS I +56 13 = WDS J00528+
 
   Part of HD 5005 trapezium system with multiple O-type stars in IC
   1590 cluster.  Types are mostly between O9 and O9.5, with two most
-  recent being O9.2V on modern grid of O-type spectral standards.
-  A recent analysis of the IC 1590 cluster by Sheikh24 finds d=2.87+-0.02kpc, age=3.54+-0.05Myr,
-  Av~1.252+-0.4mag, Rv=3.322+-0.23. 
+  recent being O9.2V on modern grid of O-type spectral standards, and
+  Sota14 shows a spectrum of it as an example of the new O9.2V type.
+  A recent analysis of the IC 1590 cluster by Sheikh24 finds
+  d=2.87+-0.02kpc, age=3.54+-0.05Myr, Av~1.252+-0.4mag,
+  Rv=3.322+-0.23. V=7.76(Mermilliod91/N=6), B-V=+0.09(Mermilliod91/N=6),
+  U-B=-0.83(Mermilliod91/N=6) => Q-method => (B-V)o=-0.315, (U-B)o=-1.12,
+  E(B-V)=0.405, Av=1.308.
 

@@ -1,19 +1,19 @@
 O6.5V
 
-The primary standard is HD 93146 (Walborn72,Walborn73,Walborn90)
+The primary standard is HD 93146 (Walborn72,Walborn73,Walborn90).
 
 Garrison94 does not list an O6.5V anchor standard, and MK73 does not
 list a O6.5V dagger standard.
 
+Conti71 classified four stars as O6.5V, with the brightest being HD 42088 (V=7.6).
 Walborn72 classified 9 stars as O6.5V, including HD 93146 and HD 42088.
 
-Conti71 classified four stars as O6.5V, with the brightest being HD 42088 (V=7.6).
-
-Walborn72 standard: HD 93146 - O6.5V
-Walborn73 standard: HD 93146 - O6.5V
-Walborn90 standard: HD 93146 - O6.5V
-Sota11 standards:   HD 91572 - O6.5V
-       		    HD 12993 - O6.5V 
+Walborn72 standard:      HD 93146 - O6.5V
+Walborn73 standard:      HD 93146 - O6.5V
+Walborn90 standard:      HD 93146 - O6.5V
+Walborn(GrayCorbally09): 
+Sota11 standards:        HD 91572 - O6.5V((f)) [Fig.6]
+       		         HD 12993 - O6.5V((f))z [Fig.8] 
 
 (B-V)(O6.5V) = -0.319 ; interp 
 => adopt (B-V)(O6.5V) = -0.319 [updated 2/7/2020]
@@ -103,20 +103,73 @@ MK73, MK78, Garcia89, and Garrison94 do not list an O6.5V standard
 
 # Primary Standard
 
-HD 93146 (in Collinder 228 cluster)
-  O6.5V: Walborn72
-  O6.5V((f)): Walborn73,Walborn90(stan)
+HD 12993
+  O6.5V: Walborn71,Walborn73
+  O6.5V((f))z: Sota11(stan/Fig.8)
+  O6.5V((f)): Morison89(N strong), Sota14(N strong)
+  ON6.5V: Conti74
+
+  Rare consistency in published subtype and luminosity class since
+  early 1970s, albeit with N noted. 
+  V=8.962+-0.020(Mermilliod91/Nobs>12),
+  B-V=0.197+-0.008(Mermilliod91/Nobs>12),
+  U-B=-0.796+-0.008(Mermilliod91/Nobs>10) => Q-method =>
+  (B-V)o=-0.328, (U-B)o=-1.169, E(B-V)=0.525, Av=1.696.
+
+  (B-V)(O6.5V) = -0.328 ; pri. stan. HD 12993 
+  (U-B)(O6.5V) = -1.169 ; pri. stan. HD 12993 
+
+HD 93146 A = CPD−59 2555, Collinder 228 65
   O6V: Levato81
+  O6.5V: Walborn72
+ *O6.5V((f)): Walborn73,Walborn90(stan)
+  O7:: Thackeray72
+  O7V((f)): MaizApellaniz16
+  O7V((f))z: Sota14
   B: Cannon,Houk75
-  
-  Primary O6.5V((f)) standard in Walborn90, arguably the best standard.
 
-# Secondary Standards
+  The only O6.5V standard for four decades has, of course, been
+  shifted half a subtype later in the recent papers
+  (e.g. GOSSS). V=8.41(Turner80), B-V=0.00(Turner80),
+  U-B=-0.91(Turner80) => Q-method => (B-V)o=-0.320, (U-B)o=-1.138,
+  E(B-V)=0.320, Av=1.032.
 
-HD 165052
-  O6.5V(n)((f)): Walborn73
+  (B-V)(O6.5V) = -0.320 ; pri. stan. 
+  (U-B)(O6.5V) = -1.138 
+
+# Secondary Standard
+
+HD 91572
+  O6V((f)): Walborn72,Garrison77
+ *O6.5V((f)): Mathys88,Sota11(stan/Fig.6),Sota14
+  O7: Hiltner56,Humphreys73,Houk75
+
+  I put this one as secondary has the types bounched around between O6
+  and O7 before it became one of the Sota11 standards (not as good
+  agreement as for HD 12993).  V=8.217+-0.018(Mermilliod91/Nobs=10),
+  B-V=0.037+-0.011(Mermilliod91/Nobs=10),
+  U-B=-0.869+-0.027(Mermilliod91/Nobs=8) => Q-method => (B-V)o=-0.315,
+  (U-B)o=-1.121, E(B-V)=0.352, Av=1.137.
+
+  (B-V)(O6.5V) = -0.315 ; sec. stan. HD 91572
+  (U-B)(O6.5V) = -1.121 ; sec. stan. HD 91572
+
 
 # Other Stars
+
+HD 165052
+  O5.5V:Vz+O8:V: Sota14
+  O6Vz+O8Vz: MaizApellaniz16
+  O6V((f))n: Garrison77
+  O6.5V(n)((f)): Walborn73
+  O6.5V: Boggs89(IUE)
+  O6.5V+O6.5V: Morrison78
+  O8: Houk88
+
+  Paper on this system on account of being a spectroscopic binary:
+  Morrison78(978ApJ...224..558M). Teff=36700K(Boggs89).
+  V=6.88(Boggs89/Chini81), B-V=0.10(Boggs89/Chini81),
+  U-B=-0.81(Boggs89/Chini81), E(B-V)=0.41(Boggs89).
 
 HD 42088
   O6.5V: Conti71,Walborn72
@@ -145,7 +198,7 @@ HD 199579 = HR 8023 = BD+44_3639 (in Cyg OB7) J2056+4455
   40000K(Fitzpatrick07), 40446K(Katz11), 40595K(Prugniel07#2) =>
   <Teff> = 39964K.
 
-BD+62_424
+BD+62 424
   O6.5V(n)((f)): Holgado20
 
   Teff=38700+-700K(Holgado20), logg=3.80+-0.10(Holgado20)
@@ -165,7 +218,7 @@ HD 305532
 
   Teff=39300+-800K(Holgado20), logg=3.84+-0.07(Holgado20)
 
-BD+61_411
+BD+61 411
   O6.5V((f))z: Holgado20
 
   Teff=38800+-1000K(Holgado20), logg=3.99+-0.18(Holgado20)
