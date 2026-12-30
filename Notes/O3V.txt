@@ -2,21 +2,36 @@ O3V
 
 There are no O3V anchor (Garrison94) or dagger (MK73) standards.
 
-Walborn90 standard:  HDE 303308 - O3V((f))
-Walborn02 standards: HD 64568 - O3V((f*)), LH 10-3058 O3V((f*))
-Sota11 standard:     HD 64568 - O3V((f*)) [Fig.6] 
+Walborn90 standard:            HD 303308           - O3V((f))
+Walborn02 standards:           HD 64568            - O3V((f*)) [pri. stan.]
+                               LH 10-3058          - O3V((f*)) [pri. stan.]
+			       Sk-71 51            - O3V((f*)) [further example]
+			       P1163 (=[P93] 1163) - O3V((f*)) [further example]
+			       P1311 (=[P93] 1311) - O3V((f*)) [further example]
+			       ST 5-51[+OB]        - O3V((f*)) [further example]
+Walborn(GrayCorbally09) stans: HD 64568            - O3V((f*)) [pri. stan.]
+                               LH 10-3058          - O3V((f*)) [pri. stan.]
+			       Sk-71 51            - O3V((f*)) [further example]
+			       P1163 (=[P93] 1163) - O3V((f*)) [further example]
+			       P1311 (=[P93] 1311) - O3V((f*)) [further example]
+			       ST 5-51[+OB]        - O3V((f*)) [further example]
+Sota11 standard:               HD 64568            - O3V((f*)) [Fig.6] 
 
 HD 64568 is the only O3V dwarf in the Sota14 GOSSS (Galactic O-Star Spectroscopic Survey ; Vizier /III/274/main), the only O3V star and earliest dwarf subtype in Holgado20.
-
 Walborn71 defined O3 from 4 Carina Nebula stars.
 Walborn82 discusses the O3 class in detail.
 Walborn02 further bifurcates O3 into O2 and O3.5 also, and states "HD 64568 and LH 10-3058 now redefine spectral type O3 V((f*))."
-
 Walborn02 also lists Sk-71_51, P1163, P1311, & ST_5-52 as examples of O3V((f*))
-
 Skiff08 does not flag any stars as O3V standards.
-
+MK78 and Keenan85 does not list an O3V standard (or earlier; only O4V and later).
 For a list of qualifiers used for spectral classification of O stars, see Sota11/Table3.
+
+  Teff(O3V) = 45900 K ; pri. stan. HD 64568  
+
+     Mv(O3V) = -5.15 ; pri. stan. HD 64568  
+   logL(O3V) =  4.14 ; pri. stan. HD 64568
+   logg(O3V) =  3.92 ; pri. stan. HD 64568  
+
 
 (B-V)(O3V)  = -0.28  ; Martins06
 (B-V)(O3V)  = -0.330 ; pri. stan. HD 64568 (Q-method)
@@ -115,15 +130,12 @@ Mass(O3V) = 59.0 Msun       ; MIST/Choi16 solar tracks for logT=4.652,logL=5.82
 Mass(O3V) =  65+8-7 Msun    ; Weidner10
 => adopt Mass(O3V) = 59 Msun [updated 4/16/2022]
 
-# No Standards
-
-MK78 and Keenan85 does not list an O3V standard (or earlier; only O4V and later).
 
 # Primary Standards
 
 HD 64568 = NGC 2467 77 = HD 64568a = HIP 38548 = NGC 2467 77 = Gaia DR3 5602033390154015744 
   O3V(f*): Walborn82
-  O3V((f*)): Walborn02,Markova11,Sota11(stan/Fig.6)
+  O3V((f*)): Walborn02,Walborn(GrayCorbally09/stan),Markova11,Sota11(stan/Fig.6)
  *O3V((f*))z: Soto14,Holgado20("weak He I lines")
   O4((f)): Garrison77
   O5:: MacConnell76
@@ -163,31 +175,48 @@ HD 64568 = NGC 2467 77 = HD 64568a = HIP 38548 = NGC 2467 77 = Gaia DR3 56020333
   plx=0.236+-0.011mas(MaizAppelaniz18).  Adopt plx=0.2241+-0.0177mas
   from GaiaEDR3, consistent with Haffner_18 group parallax from
   MaizApellaniz18 => Mv=-5.26+-0.17 [previously I had used
-  Mv=-6.22+-0.61!]  Teffs:
-  41000+-2000K(Garcia04),
-  44900+-1700K(Williams11),
-  46900+-1000K(Holgado20/Holgado22/Shen24),
-  48000+-15000K(Markova18)
-  => <Teff> = 45900K(large scatter).  loggs:
+  Mv=-6.22+-0.61!]  Teffs: 41000+-2000K(Garcia04),
+  44900+-1700K(Williams11), 46900+-1000K(Holgado20/Holgado22/Shen24),
+  48000+-15000K(Markova18) => <Teff> = 45900K(large scatter).  loggs:
   3.9+-0.2(Garcia04), 3.91+-0.08(William11),
-  3.93+-0.06(Holgado20/Holgado22/Shen24), 4.00+-0.10(Markova18) => <logg> =
-  3.92.  Rad=11.5Rsun(Markova18), Rad=15.71+0.31-1.67Rsun(Shen24).
-  Luminosities: logL=4.14+-0.07(Shen24), logL=5.80(Markova18).
+  3.93+-0.06(Holgado20/Holgado22/Shen24), 4.00+-0.10(Markova18) =>
+  <logg> = 3.92.  Rad=11.5Rsun(Markova18),
+  Rad=15.71+0.31-1.67Rsun(Shen24).  Luminosities:
+  logL=4.14+-0.07(Shen24)[seems discrepently low], logL=5.80(Markova18).
   plx=0.2241+-0.0177(GaiaEDR3).  V=9.397, plx=0.2241mas, Av=1.294 =>
   Mv=-5.15+-0.17.
-  
-# Secondary Standard
 
+  Teff(O3V) = 45900 K ; pri. stan. HD 64568  
+  (B-V)(O3V) = -0.330 ; pri. stan. HD 64568  
+  (U-B)(O3V) = -1.178 ; pri. stan. HD 64568  
+     Mv(O3V) = -5.15 ; pri. stan. HD 64568  
+   logL(O3V) =  4.14 ; pri. stan. HD 64568
+   logg(O3V) =  3.92 ; pri. stan. HD 64568  
+  
 LH 10-3058 = PGMW 3058 = [ELS2006] N11 060 = 2MASS J04564214-6624546 = Gaia DR3 4662155839859943680
- *O3V((f*)): Parker92,Walborn02(stan),Evans06,Bestenlehner25
+ *O3V((f*)): Parker92,Walborn02(stan),Evans06,Walborn(GrayCorbally09/stan),Bestenlehner25
 
   O star in LMC N11B, hence low metallicity. Note on nomenclature from
   SIMBAD: "stars in LH 10 are PGMW, other stars in LH are [L72]",
   hence LH 10-3058 = PGMW 3058.
 
+# Exemplars 
+
+Sk-71 51
+  O3V((f*)): Walborn02("further examples"),Walborn(GrayCorbally09/example)
+  
+P1163 = [P93] 1163)
+  O3V((f*)): Walborn02("further examples"),Walborn(GrayCorbally09/example)
+  
+P1311 =[P93] 1311)
+  O3V((f*)): Walborn02("further examples"),Walborn(GrayCorbally09/example)
+  
+ST 5-51[+OB]
+  O3V((f*)): Walborn02("further examples"),Walborn(GrayCorbally09/exemplar)
+
 # Deprecated Standard
 
-HDE 303308 = Cl* Trumpler 16 MJ 480
+HD 303308 = Cl* Trumpler 16 MJ 480
   O3V: Walborn71, Garmany82(Humphreys78),
   O3V((f)): Walborn73,Walborn90,Massey93
   O3: Conti77

@@ -41,7 +41,7 @@ JM53, Hiltner69, MK73, Garrison77, and Garrison94 do not list an O8V standard
 (B-V)(O8V) =  -0.32 ; SchmidtKaler82
 (B-V)(O8V) = -0.319 ; exemplar HD 41161 = HIP 28881
 (B-V)(O8V) = -0.315 ; from U-B=-1.12 from Q-method
-(B-V)(O8V) = -0.314 ; exemplar HD 97848 = HIP 54902
+(B-V)(O8V) = -0.314 ; variant stan. HD 97848 = HIP 54902
 (B-V)(O8V) =  -0.314 ; deprecated stan. HD 48279 Q-method
 (B-V)(O8V) =  -0.314 ; Gutierrez-Moreno79
 (B-V)(O8V) = -0.313 ; exemplar HD 46056 = NGC 2244 84 
@@ -58,7 +58,7 @@ JM53, Hiltner69, MK73, Garrison77, and Garrison94 do not list an O8V standard
 (U-B)(O8V) =   -1.11 ; Martins06
 (U-B)(O8V) =  -1.112 ; exemplar HD 46056 = NGC 2244 84 
 (U-B)(O8V) =   -1.116 ; deprecated stan. HD 48279 Q-method
-(U-B)(O8V) =  -1.116 ; exemplar HD 97848 = HIP 54902
+(U-B)(O8V) =  -1.116 ; variant stan. HD 97848 = HIP 54902
 (U-B)(O8V) =   -1.13 ; Johnson58,Johnson63,Johnson65,Johnson66
 (U-B)(O8V) =  -1.134 ; exemplar HD 41161 = HIP 28881
 (U-B)(O8V) =   -1.14 ; Bessell98 (lienarly interp. by EEM between O6V and O9V)
@@ -178,7 +178,7 @@ Mv(O8V) =   -4.73 ; Russeil03
 Mv(O8V) =  -4.60 ; Bowen08
 Mv(O8V) =   -4.5  ; Conti71(V)
 Mv(O8V) =   -4.47 ; HIP_69261 O8Vz plx=0.611 mas, Vmag=7.639,E(B-V)=0.335
-Mv(O8V) =  -4.46 ; exemplar HD 97848 = HIP 54902
+Mv(O8V) =  -4.46 ; variant stan. HD 97848 = HIP 54902
 Mv(O8V) =  -4.41 ; Martins06/obs.scale
 Mv(O8V) =  -4.40 ; Martins06/theor.scale
 Mv(O8V) =  -4.4  ; GrayCorbally09
@@ -269,16 +269,25 @@ HD 191978 = S III +41 3
 
 # Variant Standard
 
-HD 97848
-  O8:V:pe: Sota11(Fig.17)
+HD 97848 = HIP 54902 = ALS 2264 = MCW 1204 = CD-58 3931 = GOS G290.74+01.53 01 = Gaia DR3 5339352438763921536
+  O7.5III: Garrison77
+  O8V: Walborn82,Sota14,Holgado20
+ *O8:V:pe: Sota11(Fig.17)
+  O9IV: Morgan55
+  B0III: Houk75
 
   V=8.676+-0.012(Mermilliod91/Nobs>12),
   B-V=-0.010+-0.005(Mermilliod91/Nobs>12),
-  U-B=-0.899+-0.023(Mermilliod91/Nobs=8) => Q-method =>
-  (B-V)o=-0.314, (U-B)o=-1.116, E(B-V)=0.304, Av=0.981.
+  U-B=-0.899+-0.023(Mermilliod91/Nobs=8). EEM Q-method (9/13/26) =>
+  (B-V)o=-0.314, (U-B)o=-1.116, E(B-V)=0.304, Av=0.981, Teff=34184K,
+  BCv=-3.20.  Teff=35600+-600K(Holgado20), logg=3.67+-0.06(Holgado20).
+  plx=0.3712+-0.0283mas(GaiaDR3), G=8.617427+-0.002779(GaiaDR3).
+  Absolute magnitude using Mermilliod91 Vmag, plx from GaiaDR3, Av
+  from Q-method => Mv=-4.46.
 
-  (B-V)(O8V) = -0.314 ; variant standard HD 97848 (O8:V:pe)
-  (U-B)(O8V) = -1.116 ; variant standard HD 97848 (O8:V:pe) 
+  (B-V)(O8V) = -0.314 ; variant stan. HD 97848 = HIP 54902
+  (U-B)(O8V) = -1.116 ; variant stan. HD 97848 = HIP 54902
+  Mv(O8V) = -4.46 ; variant stan. HD 97848 = HIP 54902
 
 # Deprecated Standards
 
@@ -427,25 +436,6 @@ HD 41161 = HIP 28881 = ALS 14741 = BD+48 1339 = GOS G164.97+12.89 01 = ADS 4655 
   (B-V)(O8V) = -0.319 ; exemplar HD 41161 = HIP 28881
   (U-B)(O8V) = -1.134 ; exemplar HD 41161 = HIP 28881
   Mv(O8V) = -4.82 ; exemplar HD 41161 = HIP 28881
-
-HD 97848 = HIP 54902 = ALS 2264 = MCW 1204 = CD-58 3931 = GOS G290.74+01.53 01 = Gaia DR3 5339352438763921536
-  O7.5III: Garrison77
- *O8V: Walborn82,Sota14,Holgado20
-  O9IV: Morgan55
-  B0III: Houk75
-
-  V=8.676+-0.012(Mermilliod91/Nobs>12),
-  B-V=-0.010+-0.005(Mermilliod91/Nobs>12),
-  U-B=-0.899+-0.023(Mermilliod91/Nobs=8). EEM Q-method (9/13/26) =>
-  (B-V)o=-0.314, (U-B)o=-1.116, E(B-V)=0.304, Av=0.981, Teff=34184K,
-  BCv=-3.20.  Teff=35600+-600K(Holgado20), logg=3.67+-0.06(Holgado20).
-  plx=0.3712+-0.0283mas(GaiaDR3), G=8.617427+-0.002779(GaiaDR3).
-  Absolute magnitude using Mermilliod91 Vmag, plx from GaiaDR3, Av
-  from Q-method => Mv=-4.46.
-
-  (B-V)(O8V) = -0.314 ; exemplar HD 97848 = HIP 54902
-  (U-B)(O8V) = -1.116 ; exemplar HD 97848 = HIP 54902
-  Mv(O8V) = -4.46 ; exemplar HD 97848 = HIP 54902
 
 HD 165246 = ALS 4646 = CD-24 13880 = GOS G006.40-01.56 01 = WDS J18061-2412AB = Cl* NGC 6530 CDZ 2 = ** B 376 = ADS 11049 AB = Gaia DR3 4066063754109686016
   O8Vn: Garrison77

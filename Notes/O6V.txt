@@ -11,7 +11,7 @@ MK78 standard:           HD 199579 - O6V (on plate 3)
 Keenan85_IAU standard:   HD 199579 - O6V
 Walborn90 standard:      HD 101190 - O6V((f))
 GrayNstars standard:     HD 46150  - O6V
-Sota11 standards:        HD 42088  - O6V (note: same authors classify HD 199579 as O6.5V((f))z) 
+Sota11 standards:        HD 42088  - O6V (note: they classify HD 199579 as O6.5V((f))z) 
        			 HD 303311 - O6V 
 
 Garcia89 and Skiff08 list only one O6V MK standard: HD 199579 (MK78)
@@ -30,7 +30,7 @@ For a list of qualifiers used for spectral classification of O stars, see Sota11
 (B-V)(O6V) =  -0.326 ; pri. stan. HD 42088 = HIP 29216 
 (B-V)(O6V) =  -0.32  ; Johnson58,Johnson63,Johnson65,Johnson66,Fitzgerald70,Morgan71
 (B-V)(O6V) =  -0.321 ; U-B=-1.14 trend/Q-method
-(B-V)(O6V) =  -0.312 ; pri. stan. HD 199579 Q-method
+(B-V)(O6V) =  -0.312 ; deprecated stan. HD 199579 Q-method
 (B-V)(O6V) =  -0.28  ; Martins06
 => adopt (B-V)(O6V) = -0.321 [updated 2/7/2020]
 
@@ -104,7 +104,7 @@ Mv(O6V) =  -5.5  mag ; Schmidt-Kaler82
 Mv(O6V) = -5.3  mag ; GrayCorbally09
 Mv(O6V) = -5.20 mag ; Bowen08
 Mv(O6V) = -5.09 mag ; EEM trend for O6V
-Mv(O6V) = -5.06 mag ; pri. stan. HD 199579
+Mv(O6V) = -5.06 mag ; deprecated stan. HD 199579
 Mv(O6V) = -5.05 mag ; Russeil03
 Mv(O6V) = -5.00 mag ; Martins06/theor.scale
 Mv(O6V) =  -5.0 mag ; Walborn72 
@@ -209,21 +209,18 @@ HD 199579 = HR 8023 = BD+44_3639 (in Cyg OB7) J2056+4455
   Oe5: Cannon
 
   Was O6V standard for quite a while, however more recently Holgado20
-  classifies it later (O6.5V). V=5.959(Mermilliod91), B-V=0.045+-0.004(Mermilliod91),
-  U-B=-0.852+-0.002(Mermilliod91) => QBV => (B-V)o=-0.312, (U-B)o=-1.108,
-  E(B-V)=0.357, Av=1.151. Teff=30297 again, reddening significant.
-  Fitzpatrick07 lists E(B-V)=0.33+-0.01. Good agreement between
-  Johnson, Lesh, Garmany, Keenan, Walborn, MK78.  Williams01
-  (2001ApJ...548..425W) finds that HD 199579 has a B1V/B2V companion
-  with delta(Vmag)=2.5+-0.3 mag, mass ratio M2/M1=4+-1, and period =
-  48.52 days. plx=1.0633+-0.0589(GaiaDR2). Mv=-5.06.  Teffs:
+  classifies it later (O6.5V). V=5.959(Mermilliod91),
+  B-V=0.045+-0.004(Mermilliod91), U-B=-0.852+-0.002(Mermilliod91) =>
+  QBV => (B-V)o=-0.312, (U-B)o=-1.108, E(B-V)=0.357,
+  Av=1.151. Teff=30297 again, reddening significant.  Fitzpatrick07
+  lists E(B-V)=0.33+-0.01. Good agreement between Johnson, Lesh,
+  Garmany, Keenan, Walborn, MK78.  Williams01 (2001ApJ...548..425W)
+  finds that HD 199579 has a B1V/B2V companion with
+  delta(Vmag)=2.5+-0.3 mag, mass ratio M2/M1=4+-1, and period = 48.52
+  days. plx=1.0633+-0.0589(GaiaDR2). Mv=-5.06.  Teffs:
   26496K(26217,26803;GaiaDR3/GSP-Phot/AENEAS;discrepent!),
-  32930K(Daflon07),
-  39500+-800K(Holgado20),
-  39928K(Prugniel07#1),
-  40000K(Fitzpatrick07),
-  40446K(Katz11),
-  40595K(Prugniel07#2) =>
+  32930K(Daflon07), 39500+-800K(Holgado20), 39928K(Prugniel07#1),
+  40000K(Fitzpatrick07), 40446K(Katz11), 40595K(Prugniel07#2) =>
   <Teff> = 39964K.
 
 HD 101190 = ArMa 43 = Loden Car 24-3

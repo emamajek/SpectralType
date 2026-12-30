@@ -1,9 +1,9 @@
 O4.5V
 
-Sota11 standards: HD 15629   - O4V
-       		  HDE 303308 - O4V 
+Sota11 standards: HD 15629  - O4.5V((fc)) [Fig.6]
+       		  HD 303308 - O4.5V 
 
-MK73,MK78,Walborn90,Garrison94 do not list a O4.5V standard
+MK73,MK78,Walborn90,Garrison94,Walborn(GrayCorbally09) do not list O4.5V standards.
 
 Holgado20 lists 3 O4.5V variants: HD 155913, HD 15629, HDE 303308AB.
 HDE 303308AB has the median Teff and logg of the three.
@@ -76,33 +76,60 @@ logg(O4.5V) =  3.90+-0.08 ; HDE 303308AB Holgado20
 logg(O4.5V) =  4.02+-0.11 ; HD 155913 Holgado20
 => adopt logg(O4.5V) = 3.86 dex [updated 8/9/2025] 
 
-# Stars
+# Primary Standards
 
-HD 155913
-  O4.5Vn((f)): Holgado20
+HD 15629 = HIP 11891 = IC 1805 192 = Cl* IC 1805 HOAG 3 = GEN# +3.18050192 = 2MASS J02332059+6131183 = Gaia DR3 465535048571192704
+  O4((f)): Conti77
+ *O4.5V((fc)): Sota11(stan/Fig.6),Holgado20
+  O5V((f)): Walborn72,deBecker06,Hillwig06
+  O5f: Conti71
+  O5((f)): Conti74
 
-  Teff=42500+-1500K(Holgado20), logg=4.02+-0.11(Holgado20)
+  One of the main stars discussed in analysis of O stars in IC1805 by
+  deBecker06. V=8.416+-0.017(Mermilliod91/N>12),
+  B-V=0.421+-0.007(Mermilliod91/N>12),
+  U-B=-0.620+-0.000(Mermilliod91/N>12) => Q-method => (B-V)o=-0.324,
+  (U-B)o=-1.153, E(B-V)=0.745, Av=2.413.  E(B-V)=0.76mag(Hillwig06),
+  Rv=3.09+-0.12(Hillwig06).  Teffs: 41500K(Hillwig06),
+  41800+-500K(Holgado20), logg=3.79+-0.05(Holgado20),
+  logg=4.0(Hillwig06),
+  vsini=106+-6km/s(Hillwig06). plx=0.4848+-0.0178mas(GaiaDR3) =>
+  Av=2.413 => Mv=-5.57.  G=8.298526+-0.002778(GaiaDR3).
+  J=7.419+-0.030(2MASS), H=7.322+-0.029(2MASS),
+  Ks=7.269+-0.021(2MASS).
 
-HD 15629
-  O4.5V((fc)): Holgado20
+  Mv(O4.5V) = -5.57 ; pri. stan. HD 15629
+  (B-V)(O4.5V) = -0.324 ; pri. stan. HD 15629
+  (U-B)(O4.5V) = -1.153 ; pri. stan. HD 15629
+  Teff(O4.5V) = 41800 K ; pri. stan. HD 15629
+  logg(O4.5V) = 3.79 ; pri. stan. HD 15629
 
-  Teff=41800+-500K(Holgado20), logg=3.79+-0.05(Holgado20)
-
-HDE 303308 AB = Cl* Trumpler 16 MJ 480
+HD 303308 AB = Cl* Trumpler 16 MJ 480
   O3V: Walborn71, Garmany82(Humphreys78),
   O3V((f)): Walborn73,Walborn90,Massey93
   O3: Conti77
   O4V((f)): Alexander16(near 4100A)
   O4V((f+)): Walborn02
   O4V((fc)): Walborn10
+  O4.5V: Sota11(stan)
  *O4.5V((fc)): Sota14,Holgado20
   O5: Vijapurkar93
   O5/6V: Alexander16(near 4400A)
 
   Walborn02 redefined this star from an O3V standard
   (Walborn73,Walborn90) to a primary O4V standard (Walborn02), but
-  Sota14 and Holgado20 have it at O4.5V - and it has the median Teff
+  Sota11, Sota14, and Holgado20 have it at O4.5V - and it has the median Teff
   and logg values among the three O4.5V stars in
   Holgado20. Teff=41100+-900K(Holgado20), logg=3.90+-0.08(Holgado20)
 
+  Teff(O4.5V) = 41100 K ; pri. stan. HD 303308AB 
+
+
+
+# Stars
+
+HD 155913
+  O4.5Vn((f)): Holgado20
+
+  Teff=42500+-1500K(Holgado20), logg=4.02+-0.11(Holgado20)
 

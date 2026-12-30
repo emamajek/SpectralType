@@ -14,11 +14,14 @@ MK78 standard:       HD 46223 - O4V
 Keenan85_IAU stan.:  HD 46223 - O4V
 Garcia89 standard:   HD 46223 - O4V
 Walborn90 standard:  HD 46223 - O4V((f))
-Walborn02 standards: HD 46223 - O4V
-                     HDE 303308 - O4V (formerly O3V)
-		     W28-5    - O4V
+Walborn02 standards: HD 46223  - O4V((f+)) [pri. stan.]
+                     HD 303308 - O4V((f+)) [pri. stan.] (formerly O3V)
+		     W28-5     - O4V((f+)) [pri. stan.]
 GrayAtlas standard:  HD 46223 - O4V
 GrayNStars standard: HD 46223 - O4V
+Walborn(GrayCorbally09) stans: HD 46223  - O4V((f+)) [pri. stan.]
+                               HD 303308 - O4V((f+)) [pri. stan.]
+			       W28-5     - O4V((f+)) [pri. stan.]
 Sota11 standards:    HD 46223 - O4V((f)) [Table 2,Fig.9]
        		     HD 96715 - O4V      [Table 2]
 
@@ -30,22 +33,22 @@ Holgado20 lists 5 O4V variants: HD 5005A, HD 164794, HD 229232, HD 46223, HD 967
 
 For a list of qualifiers used for spectral classification of O stars, see Sota11/Table3.
 
-(B-V)(O4V)  =  -0.28   ; Martins06
-(B-V)(O4)   =  -0.291  ; EEM dereddened zet Pup O4I (just for comparison)
-(B-V)(O4V)  =  -0.32   ; Bohm-Vitense81
-(B-V)(O4V)  = -0.324  ; exemplar HD 96715 Q-method
-(B-V)(O4V)  = -0.325  ; exemplar HD 164794 = 9 Sgr Q-method
-(B-V)(O4V)  = -0.326  ; pri. stan. HD 46223 Q-method
-(B-V)(O4V)  = -0.326  ; U-B=-1.16 using Q-method
+(B-V)(O4V) =  -0.28  ; Martins06
+(B-V)(O4)  =  -0.291 ; EEM dereddened zet Pup O4I (just for comparison)
+(B-V)(O4V) =  -0.32  ; Bohm-Vitense81
+(B-V)(O4V) = -0.324 ; sec. stan. HD 96715
+(B-V)(O4V) = -0.325 ; exemplar HD 164794 = 9 Sgr Q-method
+(B-V)(O4V) = -0.326 ; pri. stan. HD 46223
+(B-V)(O4V)  = -0.326 ; U-B=-1.16 using Q-method
 => adopt (B-V)(O4V) = -0.326 [updated 2/7/2020]
 
-(U-B)(O4)   =  -1.125  ; EEM dereddened zet Pup O4I (just for comparison)
-(U-B)(O4V)  = -1.15   ; Martins06
-(U-B)(O4V)  = -1.153  ; exemplar HD 96715 (Q method)
-(U-B)(O4V)  = -1.156  ; exemplar HD 164794 = 9 Sgr (Q method)
-(U-B)(O4V)  = -1.161  ; pri. stan. HD 46223 (Q method)
-(U-B)(O4V)  =  -1.20   ; Bessell98
-(U-B)(O4V)  =  -1.20   ; Schmidt-Kaler82
+(U-B)(O4)  =  -1.125  ; EEM dereddened zet Pup O4I (just for comparison)
+(U-B)(O4V) =  -1.15   ; Martins06
+(U-B)(O4V) = -1.153 ; sec. stan. HD 96715 
+(U-B)(O4V) = -1.156 ; exemplar HD 164794 = 9 Sgr
+(U-B)(O4V) = -1.161 ; pri. stan. HD 46223
+(U-B)(O4V) =  -1.20   ; Bessell98
+(U-B)(O4V) =  -1.20   ; Schmidt-Kaler82
 => adopt (U-B)(O4V) = -1.16 [updated 2/7/2020]
 
 (V-Ic)(O4V) = -0.357 ; B-V=-0.326 => V-Ic via Hipparcos Vol. 1 Table 1.3.7
@@ -138,11 +141,11 @@ Rad(O4V)  = 11.5   Rsun ; HD303308/Repolust04
 
 # Primary Standards
 
-HD 46223 = NGC 2244 Johnson 3
+HD 46223 = HIP 31149 = Cl* NGC 2244 JOHN 3 = MCW 439 = ALS 8989 = 2MASS J06320931+0449246 = WDS J06322+0450AB = Gaia DR3 3131331054879415680 
   O4: Morgan65,Abt68,MK73(dagger)
   O4V: Garrison77(stan),MK78(stan),Keenan85,Garcia89,GrayAtlas
- *O4V((f)): Walborn71(stan),Walborn72,Walborn73,Walborn90,Martins11,Sota11(stan/Fig.6)
-  O4V((f+)): Walborn02
+ *O4V((f)): Walborn71(stan),Walborn72,Walborn73,Walborn90,Houk99,Martins11,Sota11(stan/Fig.6)
+  O4V((f+)): Walborn02,Walborn(GrayCorbally09/pri.stan.)
 
   Morgan65 classified the star as O4, and it has been a primary
   standard since.  Considered O4V (variant) standard by all Walborn
@@ -157,17 +160,19 @@ HD 46223 = NGC 2244 Johnson 3
   discrepent, I can't believe I'm including it here),
   42200+-500K(Holgado18,Holgado20), 43000K(Martins11),
   46000+-1000K(Bohannon90) => median Teff = 43000K.  logg =
-  3.73+-0.04(Holgado18,Holgado20). plx = 0.2777+-0.0321 mas(GaiaDR2)
-  => 1/plx(corr.Lindegren18) => 3260.5 pc (m-M)o=12.566.  Dist =
-  3254pc (BailerJones18; (m-M)o=12.562). *However*, it is member of
-  NGC2244 which has closer distance: Cantat-Gaudin20 quotes
-  D=1548.8pc(mode).  Using own GaiaDR2, it seems too luminous
-  (Mv=-7.05), but at mean cluster distance (D=1548.8pc), I get:
-  V=7.266, plx=0.646mas, Av=1.754 => Mv=-5.44.
+  3.73+-0.04(Holgado18,Holgado20). vsini=96.4+-7.0km/s(Glebock05).
+  plx=0.6968+-0.0264mas(GaiaDR3) => Av=1.754 => Mv=-5.27.
+  G=7.199829+-0.002803(GaiaDR3)
+
+  (B-V)(O4V) = -0.326 ; pri. stan. HD 46223
+  (U-B)(O4V) = -1.161 ; pri. stan. HD 46223
+   Teff(O4V) = 43000 K ; pri. stan. HD 46223
+     Mv(O4V) = -5.27 ; pri. stan. HD 46223
+   logg(O4V) = 3.73 ; pri. stan. HD 46223
 
 # Secondary Standards
 
-HD 96715
+HD 96715 = CD-59 3557 = CPD-59 3064 = ALS 2171 = LS 2171 = 2MASS J11073282-5957487 = Gaia DR3 5337740589078804736
  *O4V((f))z: Sota14,Holgado18
   O4V((f)): Walborn73[Snow94 adopts]
   O4V: Walborn72,Garrison77,Sota11(stan)
@@ -182,20 +187,27 @@ HD 96715
   45200+-1200K(Holgado18,Holgado20), 46400K(Snow94) => adopting recent
   45200+-1200K(Holgado18).  logg=4.0+-0.2(Garcia04),
   logg=3.91+-0.13(Holgado13), logg=3.84+-0.11(William11).  Mv =
-  -6.3(Snow94)
+  -6.3(Snow94). vsini=82+-6km/s(Glebocki05). plx=0.3914+-0.0184mas(GaiaDR3),
+  G=8.188017+-0.002780(GaiaDR3).
 
+  (B-V)(O4V) = -0.324 ; sec. stan. HD 96715 
+  (U-B)(O4V) = -1.153 ; sec. stan. HD 96715 
+  Teff(O4V) = 45200 K ; sec. stan. HD 96715 
+  logg(O4V) = 3.91 ; sec. stan. HD 96715 
+ 
 # Tertiary Standard
 
-W28-5 = W61 28-5 = 2MASS J05342846-6943568
-  O4V((f+)): Walborn02,Massey04
+W28-5 = W61 28-5 = 2MASS J05342846-6943568 = Gaia DR3 4657275137819689216 
+ *O4V((f+)): Walborn02(stan),Massey04,Walborn(GrayCorbally09/stan)
   O4V((f)): Massey00
 
-  LMC member from from Westerlund61, but will be lower metallicity
-  than Galactic O4V stars. 
+  I put it as tertiary as only Walborn had it as a standard, and it is
+  a LMC member (Westerlund61), i.e. will be lower metallicity than
+  Galactic O4V stars. plx=0.0037+-0.0229mas(GaiaDR3), G=13.861506(GaiaDR3). 
 
 # Exemplar 
 
-HD 164794 = 9 Sgr = NGC 6530 7 = HR 6736 
+HD 164794 = 9 Sgr = HIP 88469 = HR 6736 = NGC 6530 7 = SNA 78 = 2MASS J18035245-2421386 = WDS J18039-2422AB = Gaia DR3 4066022591147527552
   O4V: Bisiachhi82
  *O4((f))z: Sota14,Holgado20
   O4((f)): Walborn72,Walborn73,Walborn85,Conti74,Maiz-Apellaniz16
@@ -212,25 +224,32 @@ HD 164794 = 9 Sgr = NGC 6530 7 = HR 6736
   E(B-V)=0.392(Kervella19,STILISM).  plx = 0.8505+-0.0952mas(GaiaDR2).
   For NGC 3630, Damiani19 estimates D = 1325pc (plx=0.755mas,
   m-Mo=10.611).  Mv=-5.50+-0.29(NebotGomez-Moran18).  V=5.973,
-  plx=0.755mas, Av=1.128 => Mv = -5.76. Teffs: 43100+-1100K(Holgado20). logg=3.88+-0.07(Holgado20).
+  plx=0.755mas, Av=1.128 => Mv = -5.76. Teffs:
+  43100+-1100K(Holgado20). logg=3.88+-0.07(Holgado20).
 
-Cl* NGC 346 ELS 7 = Cl* NGC 346 W 6 = Cl* NGC 346 MPG 324 = 2MASS J00585738-7210336
+  (B-V)(O4V) = -0.325 ; exemplar HD 164794 = 9 Sgr
+  (U-B)(O4V) = -1.156 ; exemplar HD 164794 = 9 Sgr
+  Mv(O4V) = -5.76 ; exemplar HD 164794 = 9 Sgr
+  Teff(O4V) = 43100 K ; exemplar HD 164794 = 9 Sgr
+  logg(O4V) = 3.88 ; exemplar HD 164794 = 9 Sgr
+
+Cl* NGC 346 ELS 7 = Cl* NGC 346 W 6 = Cl* NGC 346 MPG 324 = 2MASS J00585738-7210336 = Gaia DR3 4689015706360740096
  *O4V((f)): Massey89,Walborn00
   O4V((f+)): Evans06
   O4/5V: 1986PASP...98.1133N
   O5V: Massey09
   
   SMC exemplar. 0 58 57.38 -72 10 33.7(ICRS). V=13.74, B-V=-0.29,
-  U-B=-1.00(Massey02).
+  U-B=-1.00(Massey02). G=13.970528(GaiaDR3).
 
 # Deprecated Standard
 
-HDE 303308 = Cl* Trumpler 16 MJ 480
+HD 303308 = Cl* Trumpler 16 MJ 480 = NEL 5 = DUN 98H = WDS J10451-5941H = WDS J10451-5941Ha,Hb = 2MASS J10450592-5940061 = Gaia DR3 5350358683250920704 
   O3V: Walborn71,Garmany82(Humphreys78),
   O3V((f)): Walborn73,Walborn90,Massey93
   O3: Conti77
   O4V((f)): Alexander16(near 4100A)
-  O4V((f+)): Walborn02(stan)
+  O4V((f+)): Walborn02(stan),Walborn(GrayCorbally09/stan)
   O4V((fc)): Walborn10
   O4.5V: Sota11(stan)
  *O4.5V((fc)): Sota14
@@ -238,15 +257,15 @@ HDE 303308 = Cl* Trumpler 16 MJ 480
   O5/6V: Alexander16(near 4400A)
 
   Walborn02 redefined this star from an O3V standard
-  (Walborn73,Walborn90) to a primary O4V standard (Walborn02), but
-  Sota14 and Holgado20 have it at O4.5V - and it has the median Teff
-  and logg values among the three O4.5V stars in
-  Holgado20. Teff=41100+-900K(Holgado20), logg=3.90+-0.08(Holgado20).
+  (Walborn73,Walborn90) to a primary O4V standard
+  (Walborn02,Walborn09), but Sota14 and Holgado20 have it at O4.5V -
+  and it has the median Teff and logg values among the three O4.5V
+  stars in Holgado20. Teff=41100+-900K(Holgado20),
+  logg=3.90+-0.08(Holgado20).
   
-
 # Other Stars
 
-HD 66811 = zet Pup (not O4 dwarf, but instructive for UBV colors)
+HD 66811 = zet Pup = Naos = HR 3165 = HIP 39429 = 2MASS J08033506-4000112 = Gaia DR3 5534788672055388032 (not O4 dwarf, but instructive for UBV colors)
  *O4I(n)f: Walborn72
   O4fe: Conti74
   O4f: Conti71

@@ -1,23 +1,30 @@
 O3.5V
 
 There are no O3.5V anchor (Garrison94) or dagger (MK73) standards.
-
 Walborn02 defined the O3.5V type. 
 
-Walborn02 standards: HD 93128  - O3.5V 
-                     HD 93129B - O3.5V 
-Sota11 standard:     HD 93128  - O3.5V((fc)) [Fig.6]
+Walborn02 standards:           HD 93128  - O3.5V((f+)) [pri. stan.]
+                               HD 93129B - O3.5V((f+)) [pri. stan.]
+			       HD 93205  - O3.5V((f+)) [examples]
+			       HD 93250  - O3.5V((f+)) [examples]
+Walborn(GrayCorbally09) stans: HD 93128  - O3.5V((f+)) [pri. stan.]
+                               HD 93129B - O3.5V((f+)) [pri. stan.]
+			       HD 93205  - O3.5V((f+)) [examples]
+			       HD 93250  - O3.5V((f+)) [examples]
+Sota11 standard:               HD 93128  - O3.5V((fc)) [Fig.6]
 
 Holgado20 classified two stars as O3.5V variants: HD 93128 and HD 93129B. 
 
-(U-B)(O3.5V) = -1.052 ; pri. stan. HD 93129B (Q-method)
-(U-B)(O3.5V) = -1.147 ; pri. stan. HD 93128 (Q-method)
+(U-B)(O3.5V) =  -1.052 ; sec. stan. HD 93129B
+(U-B)(O3.5V) =  -1.147 ; pri. stan. HD 93128
 (U-B)(O3.5V) = -1.17  ; interp
-(U-B)(O3.5V) = -1.185 ; exemplar HD 93205 (Q-method)
+(U-B)(O3.5V) =  -1.185 ; exemplar HD 93205 
 => adopt (U-B)(O3.5V) = -1.17 [updated 2/7/2020]
 
-(B-V)(O3.5V) = -0.322 ; pri. stan. HD 93128 (Q-method)
+(B-V)(O3.5V) =  -0.295 ; sec. stan. HD 93129B
+(B-V)(O3.5V) =  -0.322 ; pri. stan. HD 93128
 (B-V)(O3.5V) = -0.328 ; U-B=-1.17 trend/Q-method
+(B-V)(O3.5V) =  -0.332 ; exemplar HD 93205
 => adopt (B-V)(O3.5V) = -0.328 [updated 2/7/2020]
 
 (V-Ic)(O3.5V) = -0.359 ; B-V=-0.328 => V-Ic via Hipparcos Vol. 1 Table 1.3.7
@@ -36,7 +43,7 @@ Teff(O3.5V) = 48500 K ; Holgado20 (N=2 O3.5Vs but both "z" - HD 93128 49300K, HD
 => adopt Teff(O3.5V) = 44000 K (logTeff = 4.6435) [updated 9/13/2026]
 
 logg(O3.5V) = 3.76 dex ; Holgado18
-logg(O3.5V) = 3.99+-0.08 dex ; pri. stan. HD 93129B Holgado20
+logg(O3.5V) = 3.99+-0.08 dex ; sec. stan. HD 93129B Holgado20
 logg(O3.5V) = 4.09+-0.16 dex ; pri. stan. HD 93128 Holgado20
 => adopt logg(O3.5V) = 4.0 dex [updated 11/15/2022]
 
@@ -73,7 +80,7 @@ Mass(O3.5V) = 59+7-6 Msun ; Weidner10
 HD 93128 = Cl Trumpler 14 2 = Cl* Trumpler 14 MJ 157 = 2MASS J10435441-5932574
  *O3.5V((fc))z: Sota14,Holgado20
   O3.5V((fc)): Sota11(stan/Fig.6) 
-  O3.5V((f+)): Walborn02
+  O3.5V((f+)): Walborn02,Walborn(GrayCorbally09/pri.stan.)
   O3V((f)): Walborn72
   O4V: Vijapurkar93
   O4:V: Morrell88
@@ -87,44 +94,80 @@ HD 93128 = Cl Trumpler 14 2 = Cl* Trumpler 14 MJ 157 = 2MASS J10435441-5932574
   GaiaDR2 astrometry for 29 O-stars in CarOB1, Schull19 estimates mean
   distance 2.87+-0.73 pc (photometric distance 2.60+-0.28 kpc).
   2.87kpc => (m-M)o=12.289, plx=0.348mas.  For Vo=6.532, D=2.87kpc =>
-  Mv=-5.76. Teffs: 49300+-2200K(Holgado20). logg=4.09+-0.16(Holgado20). 
+  Mv=-5.76. Teffs: 49300+-2200K(Holgado20). logg=4.09+-0.16(Holgado20).
+  vsini=133+-1km/s(Gleobock05). 
+
+  (B-V)(O3.5V) = -0.322 ; pri. stan. HD 93128 
+  (U-B)(O3.5V) = -1.147 ; pri. stan. HD 93128 
+     Mv(O3.5V) = -5.76 ; pri. stan. HD 93128 
+   Teff(O3.5V) = 49300 K ; pri. stan. HD 93128 
+   logg(O3.5V) = 4.09 ; pri. stan. HD 93128  
 
 # Secondary Standard
 
 HD 93129B
-  O3.5V((f+)): Walborn02
+  O3V((f)): Walborn73
+  O3.5V((f+)): Walborn02,Walborn(GrayCorbally09/pri.stan.)
   O3.5V((f)): Sota14
  *O3.5V((f))z: MaizAppelaniz16,Holgado20
-  O3V((f)): Walborn73
 
   Only knock to secondary standard, as it did not appear in Sota11 as
   a standard (and HD 93128 did).  Secondary to a O2If* primary (HD
   93129A) 2.8" away.  V=10.745+-0.055, B-V=0.290+-0.030,
   U-B=-0.630+-0.020(Mermilliod91) => Q-method(1/2020) =>
   (B-V)o=-0.295, (U-B)o=-1.052, E(B-V)=0.585, Av=1.897.  Teffs:
-  47700+-1800K(Holgado20). logg=3.99+-0.08(Holgado20).
+  46500+-1500K(Repolust04), 47700+-1800K(Holgado20),
+  48000+-3000K(Simon83), 52000+-1500K(Kudritski80) +> adopt
+  Teff=47700K.  logg=3.99+-0.08(Holgado20).
+
+  Teff(O3.5V) = 47700K ; sec. stan. HD 93129B
+  logg(O3.5V) = 3.99 ; sec. stan. HD 93129B 
+  (B-V)(O3.5V) = -0.295 ; sec. stan. HD 93129B
+  (U-B)(O3.5V) = -1.052 ; sec. stan. HD 93129B
 
 # Exemplars
 
-HD 93205 = LS 1849
+HD 93205 = V560 Car = CD-59 3294 = LS 1849
+  O3.5V((f+)): Walborn02("further example"),Walborn(GrayCorbally09/example)
   O3.5V((f+))+O8V: Walborn02
  *O3.5V((f))+O8V: Sota14
-  O3V+O8V: Morrell01
+  O3V+O8V: Morrell01,Benvenuto02
   O3+O8:: Conti76
   O3: Conti77
   O3V: Walborn71
+  B: Houk75
 
-  V=7.748+-0.004, B-V=0.062+-0.015, U-B=-0.908+-0.004(Mermilliod91)
-  => Q-method(1/2020) => (B-V)o=-0.332, (U-B)o=-1.185, E(B-V)=0.394,
-  Av=1.270. 
+  Spectroscopic binary of two O stars that orbit each other every 6
+  days; members of Trumpler 16.  Benvenuto02 present a detailed study
+  of the system.  V=7.748+-0.004, B-V=0.062+-0.015,
+  U-B=-0.908+-0.004(Mermilliod91) => Q-method(1/2020) =>
+  (B-V)o=-0.332, (U-B)o=-1.185, E(B-V)=0.394, Av=1.270. Teffs:
+  36320K(Kaltcheva93), 40000+-2000K(Garcia04), 44700K(Vansina82),
+  55000K(Conti76), 55000K(Conti77).  Masses:
+  M1=60+-19Msun,40+-9Myr(Benvenuto02), M2~25Msun. RV orbit predicts
+  mass ratio M2/M1=0.423+-0.009.
+
+  (B-V)(O3.5V) = -0.332 ; exemplar HD 93205 
+  (U-B)(O3.5V) = -1.185 ; ter. stan. HD 93205 
+  Teff(O3.5V) = 44700K: ; ter. stan. HD 93205 
 
 # Other Stars
 
-HD 93250
-  O3.5V((f+))+O8V: Walborn02
-  O3V((f)): Walborn71
+HD 93250 = HIP 52558 
   O3: Conti77
+  O3V((f)): Walborn71
+  O3III(f): Mathys89
+  O3.5V((f+)): Walborn(GrayCorbally09/example)
+  O3.5V((f+))+O8V: Walborn02
  *O4IV(fc): MaizAppelaniz16
   O4III(fc): Sota14
   O5: Morgan55
   O6/7: Houk75
+
+  I've deprecated it as a standard as recently Sota14 and
+  MaizApellaniz16 both move it half a subtype cooler and lower gravity
+  luminosity classes. V=7.35(HIP), B-V=0.145+-0.016(HIP).  Teffs:
+  37250K(Kaltecheva93), 40000+-2000K(Garcia04), 46000K(Repolust03),
+  50500K(Puls96), 51000K(Kudritksi92), 52500(Kudritski80),
+  55000K(Conti77). vsini=106.0+-5.5km/s(Glebock05).
+
